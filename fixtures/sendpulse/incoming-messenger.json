@@ -1,0 +1,31 @@
+[
+  {
+    "info": {
+      "message": {
+        "channel_data": {
+          "message_id": "fb-mid-001",
+          "message": {
+            "id": "fb-mid-001",
+            "text": "Aveți livrare în Bălți?",
+            "timestamp": 1792324860
+          }
+        }
+      }
+    },
+    "service": "messenger",
+    "title": "incoming_message",
+    "bot": {
+      "url": "https://m.me/demo_page",
+      "external_id": "fb-page-demo",
+      "id": "bot-messenger-demo",
+      "name": "Demo Messenger Bot"
+    },
+    "contact": {
+      "id": "contact-messenger-demo",
+      "name": "Client demonstrativ",
+      "last_message": "Aveți livrare în Bălți?",
+      "tags": []
+    },
+    "date": 1792324860
+  }
+]

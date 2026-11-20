@@ -1,0 +1,19 @@
+FROM node:24-bookworm-slim AS build
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY tsconfig.json ./
+COPY src ./src
+COPY scripts ./scripts
+RUN npm run build
+
+FROM node:24-bookworm-slim AS node-runtime
+
+FROM postgres:16-bookworm
+COPY --from=node-runtime /usr/local/ /usr/local/
+WORKDIR /app
+COPY --from=build /app/dist ./dist
+COPY scripts/backup-postgres.sh scripts/restore-postgres.sh scripts/recovery-drill.sh ./scripts/
+RUN chmod 0555 scripts/backup-postgres.sh scripts/restore-postgres.sh scripts/recovery-drill.sh
+USER postgres
+ENTRYPOINT ["/bin/bash"]

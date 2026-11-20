@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Skin Look off-VPS backup copy every day
+
+[Timer]
+OnCalendar=*-*-* 05:00:00 UTC
+Persistent=true
+RandomizedDelaySec=10m
+Unit=skinlook-offsite-backup.service
+
+[Install]
+WantedBy=timers.target

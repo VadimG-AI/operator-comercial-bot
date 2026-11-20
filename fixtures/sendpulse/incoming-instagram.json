@@ -1,0 +1,35 @@
+[
+  {
+    "info": {
+      "message": {
+        "channel_data": {
+          "message_id": "ig-mid-001",
+          "message": {
+            "id": "ig-mid-001",
+            "text": "Bună, care este prețul setului?",
+            "timestamp": 1792324800
+          },
+          "referral": {
+            "source": "ADS",
+            "ad_id": "ad-demo-001"
+          }
+        }
+      }
+    },
+    "service": "instagram",
+    "title": "incoming_message",
+    "bot": {
+      "url": "https://instagram.com/demo_business",
+      "external_id": "ig-business-demo",
+      "id": "bot-instagram-demo",
+      "name": "Demo Instagram Bot"
+    },
+    "contact": {
+      "id": "contact-instagram-demo",
+      "name": "Client demonstrativ",
+      "last_message": "Bună, care este prețul setului?",
+      "tags": []
+    },
+    "date": 1792324800
+  }
+]

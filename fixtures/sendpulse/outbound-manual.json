@@ -1,0 +1,30 @@
+[
+  {
+    "info": {
+      "message": {
+        "channel_data": {
+          "message_id": "ig-out-mid-001",
+          "message": {
+            "id": "ig-out-mid-001",
+            "text": "Vă răspunde operatorul acum."
+          }
+        }
+      }
+    },
+    "service": "instagram",
+    "title": "outgoing_message",
+    "bot": {
+      "url": "https://instagram.com/demo_business",
+      "external_id": "ig-business-demo",
+      "id": "bot-instagram-demo",
+      "name": "Demo Instagram Bot"
+    },
+    "contact": {
+      "id": "contact-instagram-demo",
+      "name": "Client demonstrativ",
+      "last_message": "Vă răspunde operatorul acum.",
+      "tags": []
+    },
+    "date": 1792324920
+  }
+]

@@ -1,0 +1,23 @@
+name: skin-look-ai-staging
+services:
+  caddy:
+    labels:
+      com.skinlook.environment: staging
+  api:
+    labels:
+      com.skinlook.environment: staging
+  worker:
+    labels:
+      com.skinlook.environment: staging
+  postgres:
+    labels:
+      com.skinlook.environment: staging
+volumes:
+  postgres-data:
+    name: skin-look-ai-staging-postgres
+  backup-data:
+    name: skin-look-ai-staging-backups
+  caddy-data:
+    name: skin-look-ai-staging-caddy-data
+  caddy-config:
+    name: skin-look-ai-staging-caddy-config

@@ -1,0 +1,483 @@
+{
+  "routes": [
+    {
+      "adId": "120254240346460359",
+      "productName": "Crema Avocado",
+      "allowedSkus": [
+        "SD40985"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "avocado",
+        "crema avocado"
+      ],
+      "offers": [
+        {
+          "quantity": 3,
+          "price": 538,
+          "deliveryIncluded": true
+        }
+      ],
+      "sourceId": "ad-route:120254240346460359"
+    },
+    {
+      "adId": "120251174760510361",
+      "productName": "Stick Kakashow",
+      "allowedSkus": [
+        "C435-1",
+        "C435-2"
+      ],
+      "shades": {
+        "Ivory": "C435-1",
+        "Natural": "C435-2"
+      },
+      "customerTerms": [
+        "stick",
+        "kakashow",
+        "fond de ten",
+        "crema tonala",
+        "ivory",
+        "natural"
+      ],
+      "sourceId": "ad-route:120251174760510361"
+    },
+    {
+      "adId": "120250825166210361",
+      "productName": "Crem crapaturi călcâie",
+      "allowedSkus": [
+        "ME1010"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "crema picioare",
+        "crema calcaie",
+        "calcaie",
+        "foot repair",
+        "crapaturi"
+      ],
+      "sourceId": "ad-route:120250825166210361"
+    },
+    {
+      "adId": "120249496864330361",
+      "productName": "Crem crapaturi călcâie",
+      "allowedSkus": [
+        "ME1010"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "crema picioare",
+        "crema calcaie",
+        "calcaie",
+        "foot repair",
+        "crapaturi"
+      ],
+      "sourceId": "ad-route:120249496864330361"
+    },
+    {
+      "adId": "120250998543000361",
+      "productName": "Stick Kakashow",
+      "allowedSkus": [
+        "C435-1",
+        "C435-2"
+      ],
+      "shades": {
+        "Ivory": "C435-1",
+        "Natural": "C435-2"
+      },
+      "customerTerms": [
+        "stick",
+        "kakashow",
+        "fond de ten",
+        "crema tonala",
+        "ivory",
+        "natural"
+      ],
+      "sourceId": "ad-route:120250998543000361"
+    },
+    {
+      "adId": "120241887883840361",
+      "productName": "Crema Dragon Blood",
+      "allowedSkus": [
+        "SD80939"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "crema dragon",
+        "dragon blood",
+        "dragon",
+        "antirid",
+        "crema antirid"
+      ],
+      "sourceId": "ad-route:120241887883840361"
+    },
+    {
+      "adId": "120251243762800361",
+      "productName": "Crema Dragon Blood",
+      "allowedSkus": [
+        "SD80939"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "crema dragon",
+        "dragon blood",
+        "dragon",
+        "antirid",
+        "crema antirid"
+      ],
+      "sourceId": "ad-route:120251243762800361"
+    },
+    {
+      "adId": "120251243594390361",
+      "productName": "Aparat de masaj corporal cu vacuum",
+      "allowedSkus": [
+        "10139602"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "masaj vacuum",
+        "masajor",
+        "aparat de masaj",
+        "celulita"
+      ],
+      "offers": [
+        {
+          "quantity": 1,
+          "price": 590,
+          "deliveryIncluded": true
+        }
+      ],
+      "extraPrices": [
+        180
+      ],
+      "bundles": [
+        {
+          "total": 690,
+          "lines": [
+            {
+              "sku": "10139602",
+              "quantity": 1,
+              "price": 510
+            },
+            {
+              "sku": "DS5194-1",
+              "quantity": 1,
+              "price": 180
+            }
+          ]
+        }
+      ],
+      "sourceId": "ad-route:120251243594390361"
+    },
+    {
+      "adId": "120250688959220361",
+      "productName": "Cremă facială cu Retinol și Colagen",
+      "allowedSkus": [
+        "ME5010"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "retinol",
+        "crema retinol",
+        "colagen"
+      ],
+      "sourceId": "ad-route:120250688959220361"
+    },
+    {
+      "adId": "120251376152700361",
+      "productName": "Cremă facială cu Retinol și Colagen",
+      "allowedSkus": [
+        "ME5010"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "retinol",
+        "crema retinol",
+        "colagen"
+      ],
+      "sourceId": "ad-route:120251376152700361"
+    },
+    {
+      "adId": "120251376381200361",
+      "productName": "Cremă facială cu Retinol și Colagen",
+      "allowedSkus": [
+        "ME5010"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "retinol",
+        "crema retinol",
+        "colagen"
+      ],
+      "sourceId": "ad-route:120251376381200361"
+    },
+    {
+      "adId": "120251376431450361",
+      "productName": "Cremă facială cu Retinol și Colagen",
+      "allowedSkus": [
+        "ME5010"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "retinol",
+        "crema retinol",
+        "colagen"
+      ],
+      "sourceId": "ad-route:120251376431450361"
+    },
+    {
+      "adId": "120242076707320361",
+      "productName": "Crema Avocado",
+      "allowedSkus": [
+        "SD40985"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "avocado",
+        "crema avocado"
+      ],
+      "sourceId": "ad-route:120242076707320361"
+    },
+    {
+      "adId": "120251329166080361",
+      "productName": "Spray pentru creșterea părului cu ghimbir și rozmarin",
+      "allowedSkus": [
+        "DS5591"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "spray",
+        "spray par",
+        "cadere par",
+        "ghimbir",
+        "rozmarin"
+      ],
+      "sourceId": "ad-route:120251329166080361"
+    },
+    {
+      "adId": "120251364724790361",
+      "productName": "Fond de ten stick O'CHEAL",
+      "allowedSkus": [
+        "36055-1",
+        "36055-2",
+        "36055-3",
+        "36055-4",
+        "36055-5"
+      ],
+      "shades": {
+        "Ivory": "36055-1",
+        "Natural": "36055-2",
+        "Light Complexion": "36055-3",
+        "Wheat": "36055-4",
+        "Deep Wheat": "36055-5"
+      },
+      "customerTerms": [
+        "stick",
+        "fond de ten",
+        "ocheal",
+        "crema tonala",
+        "ivory",
+        "natural",
+        "wheat"
+      ],
+      "sourceId": "ad-route:120251364724790361"
+    },
+    {
+      "adId": "120251364908650361",
+      "productName": "Fond de ten stick O'CHEAL",
+      "allowedSkus": [
+        "36055-1",
+        "36055-2",
+        "36055-3",
+        "36055-4",
+        "36055-5"
+      ],
+      "shades": {
+        "Ivory": "36055-1",
+        "Natural": "36055-2",
+        "Light Complexion": "36055-3",
+        "Wheat": "36055-4",
+        "Deep Wheat": "36055-5"
+      },
+      "customerTerms": [
+        "stick",
+        "fond de ten",
+        "ocheal",
+        "crema tonala",
+        "ivory",
+        "natural",
+        "wheat"
+      ],
+      "sourceId": "ad-route:120251364908650361"
+    },
+    {
+      "adId": "120251364937840361",
+      "productName": "Fond de ten stick O'CHEAL",
+      "allowedSkus": [
+        "36055-1",
+        "36055-2",
+        "36055-3",
+        "36055-4",
+        "36055-5"
+      ],
+      "shades": {
+        "Ivory": "36055-1",
+        "Natural": "36055-2",
+        "Light Complexion": "36055-3",
+        "Wheat": "36055-4",
+        "Deep Wheat": "36055-5"
+      },
+      "customerTerms": [
+        "stick",
+        "fond de ten",
+        "ocheal",
+        "crema tonala",
+        "ivory",
+        "natural",
+        "wheat"
+      ],
+      "sourceId": "ad-route:120251364937840361"
+    },
+    {
+      "adId": "120251292933470361",
+      "productName": "Periuță de dinți electrică",
+      "allowedSkus": [
+        "10441102"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "perie dinti",
+        "periuta",
+        "periuta electrica",
+        "perie de dinti"
+      ],
+      "sourceId": "ad-route:120251292933470361"
+    },
+    {
+      "adId": "120251293538930361",
+      "productName": "Periuță de dinți electrică",
+      "allowedSkus": [
+        "10441102"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "perie dinti",
+        "periuta",
+        "periuta electrica",
+        "perie de dinti"
+      ],
+      "sourceId": "ad-route:120251293538930361"
+    },
+    {
+      "adId": "120251293567340361",
+      "productName": "Periuță de dinți electrică",
+      "allowedSkus": [
+        "10441102"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "perie dinti",
+        "periuta",
+        "periuta electrica",
+        "perie de dinti"
+      ],
+      "sourceId": "ad-route:120251293567340361"
+    },
+    {
+      "adId": "120251293715610361",
+      "productName": "Periuță de dinți electrică",
+      "allowedSkus": [
+        "10441102"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "perie dinti",
+        "periuta",
+        "periuta electrica",
+        "perie de dinti"
+      ],
+      "sourceId": "ad-route:120251293715610361"
+    },
+    {
+      "adId": "120251293784420361",
+      "productName": "Periuță de dinți electrică",
+      "allowedSkus": [
+        "10441102"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "perie dinti",
+        "periuta",
+        "periuta electrica",
+        "perie de dinti"
+      ],
+      "sourceId": "ad-route:120251293784420361"
+    },
+    {
+      "adId": "120251293897670361",
+      "productName": "Periuță de dinți electrică",
+      "allowedSkus": [
+        "10441102"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "perie dinti",
+        "periuta",
+        "periuta electrica",
+        "perie de dinti"
+      ],
+      "sourceId": "ad-route:120251293897670361"
+    },
+    {
+      "adId": "120251273136920361",
+      "productName": "Pilă electrică pentru călcâie (neagră)",
+      "allowedSkus": [
+        "111157"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "pila",
+        "pila electrica",
+        "pila neagra",
+        "calcaie"
+      ],
+      "sourceId": "ad-route:120251273136920361"
+    },
+    {
+      "adId": "120251273230850361",
+      "productName": "Pilă profesională pentru călcâie (albă)",
+      "allowedSkus": [
+        "111161"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "pila",
+        "pila electrica",
+        "pila alba",
+        "calcaie"
+      ],
+      "sourceId": "ad-route:120251273230850361"
+    },
+    {
+      "adId": "120242345883620361",
+      "productName": "Set Avocado 4 produse pentru păr",
+      "allowedSkus": [
+        "L141110"
+      ],
+      "shades": {},
+      "customerTerms": [
+        "avocado",
+        "sampon",
+        "set avocado",
+        "par"
+      ],
+      "offers": [
+        {
+          "quantity": 1,
+          "price": 690,
+          "deliveryIncluded": true
+        }
+      ],
+      "sourceId": "ad-route:120242345883620361"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: skin-look-ai-production
+services:
+  caddy:
+    labels:
+      com.skinlook.environment: production
+  api:
+    labels:
+      com.skinlook.environment: production
+  worker:
+    labels:
+      com.skinlook.environment: production
+  postgres:
+    labels:
+      com.skinlook.environment: production
+volumes:
+  postgres-data:
+    name: skin-look-ai-production-postgres
+  backup-data:
+    name: skin-look-ai-production-backups
+  caddy-data:
+    name: skin-look-ai-production-caddy-data
+  caddy-config:
+    name: skin-look-ai-production-caddy-config

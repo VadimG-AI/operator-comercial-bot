@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+output/
+_archive/
+.superpowers/
+*.dump
+*.dump.enc
+*.log
+*.tgz
+*.tar.gz
+*.zip
+coverage/
+.DS_Store
+Thumbs.db

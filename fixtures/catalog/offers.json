@@ -1,0 +1,4714 @@
+{
+  "source": {
+    "workbookPath": "D:\\AI Projects\\Price Trend Spot.xlsx",
+    "sheet": "Price",
+    "sha256": "2B2951A7F30B9B8206440C2620CD3FB4F8263A6D9CB3D211E4BB0D6E5769198C"
+  },
+  "offers": {
+    "productOffers": [
+      {
+        "sku": "SD40985",
+        "quantity": 1,
+        "price": 270,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D5:F5"
+      },
+      {
+        "sku": "SD40985",
+        "quantity": 2,
+        "price": 470,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D5:F5"
+      },
+      {
+        "sku": "SD40985",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D5:F5"
+      },
+      {
+        "sku": "SD42392",
+        "quantity": 1,
+        "price": 290,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D6:F6"
+      },
+      {
+        "sku": "SD42392",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D6:F6"
+      },
+      {
+        "sku": "SD42392",
+        "quantity": 3,
+        "price": 620,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D6:F6"
+      },
+      {
+        "sku": "SD80939",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D7:F7"
+      },
+      {
+        "sku": "SD80939",
+        "quantity": 2,
+        "price": 470,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D7:F7"
+      },
+      {
+        "sku": "SD80939",
+        "quantity": 3,
+        "price": 630,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D7:F7"
+      },
+      {
+        "sku": "SD50738",
+        "quantity": 1,
+        "price": 249,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D14:F14"
+      },
+      {
+        "sku": "SD50738",
+        "quantity": 2,
+        "price": 440,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D14:F14"
+      },
+      {
+        "sku": "SD50738",
+        "quantity": 3,
+        "price": 549,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D14:F14"
+      },
+      {
+        "sku": "SD38180",
+        "quantity": 1,
+        "price": 120,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D16:F16"
+      },
+      {
+        "sku": "SD38180",
+        "quantity": 2,
+        "price": 190,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D16:F16"
+      },
+      {
+        "sku": "SD38180",
+        "quantity": 3,
+        "price": 246,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D16:F16"
+      },
+      {
+        "sku": "SD31929",
+        "quantity": 1,
+        "price": 130,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D17:F17"
+      },
+      {
+        "sku": "SD31929",
+        "quantity": 2,
+        "price": 220,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D17:F17"
+      },
+      {
+        "sku": "SD31929",
+        "quantity": 3,
+        "price": 255,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D17:F17"
+      },
+      {
+        "sku": "SD46276",
+        "quantity": 1,
+        "price": 270,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D19:F19"
+      },
+      {
+        "sku": "SD46276",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D19:F19"
+      },
+      {
+        "sku": "SD46276",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D19:F19"
+      },
+      {
+        "sku": "H801-1",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D22:F22"
+      },
+      {
+        "sku": "H801-1",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D22:F22"
+      },
+      {
+        "sku": "H801-1",
+        "quantity": 3,
+        "price": 510,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D22:F22"
+      },
+      {
+        "sku": "H801-2",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D22:F22"
+      },
+      {
+        "sku": "H801-2",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D22:F22"
+      },
+      {
+        "sku": "H801-2",
+        "quantity": 3,
+        "price": 510,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D22:F22"
+      },
+      {
+        "sku": "C435-1",
+        "quantity": 1,
+        "price": 269,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D23:F23"
+      },
+      {
+        "sku": "C435-1",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D23:F23"
+      },
+      {
+        "sku": "C435-1",
+        "quantity": 3,
+        "price": 540,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D23:F23"
+      },
+      {
+        "sku": "C435-2",
+        "quantity": 1,
+        "price": 269,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D23:F23"
+      },
+      {
+        "sku": "C435-2",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D23:F23"
+      },
+      {
+        "sku": "C435-2",
+        "quantity": 3,
+        "price": 540,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D23:F23"
+      },
+      {
+        "sku": "GX2016-1",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D24:F24"
+      },
+      {
+        "sku": "GX2016-1",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D24:F24"
+      },
+      {
+        "sku": "GX2016-1",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D24:F24"
+      },
+      {
+        "sku": "GX2016-2",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D25:F25"
+      },
+      {
+        "sku": "GX2016-2",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D25:F25"
+      },
+      {
+        "sku": "GX2016-2",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D25:F25"
+      },
+      {
+        "sku": "ME3010-1",
+        "quantity": 1,
+        "price": 270,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-1",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-1",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-2",
+        "quantity": 1,
+        "price": 270,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-2",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-2",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-3",
+        "quantity": 1,
+        "price": 270,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-3",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3010-3",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D26:F26"
+      },
+      {
+        "sku": "ME3020-1",
+        "quantity": 1,
+        "price": 190,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D27:F27"
+      },
+      {
+        "sku": "ME3020-1",
+        "quantity": 2,
+        "price": 340,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D27:F27"
+      },
+      {
+        "sku": "ME3020-1",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D27:F27"
+      },
+      {
+        "sku": "ME3020-2",
+        "quantity": 1,
+        "price": 190,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D27:F27"
+      },
+      {
+        "sku": "ME3020-2",
+        "quantity": 2,
+        "price": 340,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D27:F27"
+      },
+      {
+        "sku": "ME3020-2",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D27:F27"
+      },
+      {
+        "sku": "201002",
+        "quantity": 1,
+        "price": 257,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D32:F32"
+      },
+      {
+        "sku": "201002",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D32:F32"
+      },
+      {
+        "sku": "201002",
+        "quantity": 3,
+        "price": 565,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D32:F32"
+      },
+      {
+        "sku": "201029",
+        "quantity": 1,
+        "price": 250,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D33:F33"
+      },
+      {
+        "sku": "201029",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D33:F33"
+      },
+      {
+        "sku": "201029",
+        "quantity": 3,
+        "price": 550,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D33:F33"
+      },
+      {
+        "sku": "ME4010",
+        "quantity": 1,
+        "price": 265,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D34:F34"
+      },
+      {
+        "sku": "ME4010",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D34:F34"
+      },
+      {
+        "sku": "ME4010",
+        "quantity": 3,
+        "price": 565,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D34:F34"
+      },
+      {
+        "sku": "202023-1",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-1",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-1",
+        "quantity": 3,
+        "price": 615,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-2",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-2",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-2",
+        "quantity": 3,
+        "price": 615,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-3",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-3",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "202023-3",
+        "quantity": 3,
+        "price": 615,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D36:F36"
+      },
+      {
+        "sku": "8853",
+        "quantity": 1,
+        "price": 290,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D37:F37"
+      },
+      {
+        "sku": "8853",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D37:F37"
+      },
+      {
+        "sku": "8853",
+        "quantity": 3,
+        "price": 630,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D37:F37"
+      },
+      {
+        "sku": "205001-1",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D38:F38"
+      },
+      {
+        "sku": "205001-1",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D38:F38"
+      },
+      {
+        "sku": "205001-1",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D38:F38"
+      },
+      {
+        "sku": "205001-2",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D38:F38"
+      },
+      {
+        "sku": "205001-2",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D38:F38"
+      },
+      {
+        "sku": "205001-2",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D38:F38"
+      },
+      {
+        "sku": "S985-1",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-1",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-1",
+        "quantity": 3,
+        "price": 572,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-2",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-2",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-2",
+        "quantity": 3,
+        "price": 572,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-3",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-3",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-3",
+        "quantity": 3,
+        "price": 572,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-4",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-4",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "S985-4",
+        "quantity": 3,
+        "price": 572,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D39:F39"
+      },
+      {
+        "sku": "G1117",
+        "quantity": 1,
+        "price": 150,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D40:F40"
+      },
+      {
+        "sku": "G1117",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D40:F40"
+      },
+      {
+        "sku": "G1117",
+        "quantity": 3,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D40:F40"
+      },
+      {
+        "sku": "SD04421",
+        "quantity": 1,
+        "price": 70,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D42:F42"
+      },
+      {
+        "sku": "SD04421",
+        "quantity": 2,
+        "price": 120,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D42:F42"
+      },
+      {
+        "sku": "SD04421",
+        "quantity": 3,
+        "price": 150,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D42:F42"
+      },
+      {
+        "sku": "GX1157-1",
+        "quantity": 1,
+        "price": 235,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-1",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-1",
+        "quantity": 3,
+        "price": 515,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-2",
+        "quantity": 1,
+        "price": 235,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-2",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-2",
+        "quantity": 3,
+        "price": 515,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-3",
+        "quantity": 1,
+        "price": 235,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-3",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-3",
+        "quantity": 3,
+        "price": 515,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-4",
+        "quantity": 1,
+        "price": 235,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-4",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-4",
+        "quantity": 3,
+        "price": 515,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-5",
+        "quantity": 1,
+        "price": 235,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-5",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-5",
+        "quantity": 3,
+        "price": 515,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-6",
+        "quantity": 1,
+        "price": 235,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-6",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "GX1157-6",
+        "quantity": 3,
+        "price": 515,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D43:F43"
+      },
+      {
+        "sku": "S982-1",
+        "quantity": 1,
+        "price": 80,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-1",
+        "quantity": 2,
+        "price": 140,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-1",
+        "quantity": 3,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-2",
+        "quantity": 1,
+        "price": 80,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-2",
+        "quantity": 2,
+        "price": 140,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-2",
+        "quantity": 3,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-3",
+        "quantity": 1,
+        "price": 80,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-3",
+        "quantity": 2,
+        "price": 140,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-3",
+        "quantity": 3,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-4",
+        "quantity": 1,
+        "price": 80,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-4",
+        "quantity": 2,
+        "price": 140,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-4",
+        "quantity": 3,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-5",
+        "quantity": 1,
+        "price": 80,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-5",
+        "quantity": 2,
+        "price": 140,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-5",
+        "quantity": 3,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-6",
+        "quantity": 1,
+        "price": 80,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-6",
+        "quantity": 2,
+        "price": 140,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "S982-6",
+        "quantity": 3,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D44:F44"
+      },
+      {
+        "sku": "GX1035-1",
+        "quantity": 1,
+        "price": 195,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-1",
+        "quantity": 2,
+        "price": 350,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-1",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-2",
+        "quantity": 1,
+        "price": 195,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-2",
+        "quantity": 2,
+        "price": 350,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-2",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-3",
+        "quantity": 1,
+        "price": 195,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-3",
+        "quantity": 2,
+        "price": 350,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-3",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-4",
+        "quantity": 1,
+        "price": 195,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-4",
+        "quantity": 2,
+        "price": 350,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-4",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-5",
+        "quantity": 1,
+        "price": 195,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-5",
+        "quantity": 2,
+        "price": 350,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-5",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-6",
+        "quantity": 1,
+        "price": 195,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-6",
+        "quantity": 2,
+        "price": 350,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "GX1035-6",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D45:F45"
+      },
+      {
+        "sku": "S977-1",
+        "quantity": 1,
+        "price": 135,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-1",
+        "quantity": 2,
+        "price": 190,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-1",
+        "quantity": 3,
+        "price": 225,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-2",
+        "quantity": 1,
+        "price": 135,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-2",
+        "quantity": 2,
+        "price": 190,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-2",
+        "quantity": 3,
+        "price": 225,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-3",
+        "quantity": 1,
+        "price": 135,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-3",
+        "quantity": 2,
+        "price": 190,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-3",
+        "quantity": 3,
+        "price": 225,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-4",
+        "quantity": 1,
+        "price": 135,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-4",
+        "quantity": 2,
+        "price": 190,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-4",
+        "quantity": 3,
+        "price": 225,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-5",
+        "quantity": 1,
+        "price": 135,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-5",
+        "quantity": 2,
+        "price": 190,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-5",
+        "quantity": 3,
+        "price": 225,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-6",
+        "quantity": 1,
+        "price": 135,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-6",
+        "quantity": 2,
+        "price": 190,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "S977-6",
+        "quantity": 3,
+        "price": 225,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D46:F46"
+      },
+      {
+        "sku": "HR416-1",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D47:F47"
+      },
+      {
+        "sku": "HR416-1",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D47:F47"
+      },
+      {
+        "sku": "HR416-1",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D47:F47"
+      },
+      {
+        "sku": "HR416-2",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D47:F47"
+      },
+      {
+        "sku": "HR416-2",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D47:F47"
+      },
+      {
+        "sku": "HR416-2",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D47:F47"
+      },
+      {
+        "sku": "ME2011-1",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-1",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-1",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-10",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-10",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-10",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-11",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-11",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-11",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-12",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-12",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-12",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-2",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-2",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-2",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-3",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-3",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-3",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-4",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-4",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-4",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-5",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-5",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-5",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-6",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-6",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-6",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-7",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-7",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-7",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-8",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-8",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-8",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-9",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-9",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "ME2011-9",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D48:F48"
+      },
+      {
+        "sku": "LS08-01",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-01",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-01",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-02",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-02",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-02",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-03",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-03",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-03",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-04",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-04",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-04",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-05",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-05",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-05",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-06",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-06",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-06",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-07",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-07",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-07",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-08",
+        "quantity": 1,
+        "price": 169,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-08",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "LS08-08",
+        "quantity": 3,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D49:F49"
+      },
+      {
+        "sku": "L1107-1",
+        "quantity": 1,
+        "price": 245,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-1",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-1",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-2",
+        "quantity": 1,
+        "price": 245,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-2",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-2",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-3",
+        "quantity": 1,
+        "price": 245,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-3",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-3",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-4",
+        "quantity": 1,
+        "price": 245,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-4",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-4",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-5",
+        "quantity": 1,
+        "price": 245,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-5",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-5",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-6",
+        "quantity": 1,
+        "price": 245,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-6",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "L1107-6",
+        "quantity": 3,
+        "price": 530,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D50:F50"
+      },
+      {
+        "sku": "ME2010-1",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-1",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-1",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-2",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-2",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-2",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-3",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-3",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-3",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-4",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-4",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-4",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-5",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-5",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-5",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-6",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-6",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-6",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-7",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-7",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-7",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-8",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-8",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "ME2010-8",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D51:F51"
+      },
+      {
+        "sku": "S9125-1",
+        "quantity": 1,
+        "price": 229,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D53:F53"
+      },
+      {
+        "sku": "S9125-1",
+        "quantity": 2,
+        "price": 359,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D53:F53"
+      },
+      {
+        "sku": "S9125-1",
+        "quantity": 3,
+        "price": 440,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D53:F53"
+      },
+      {
+        "sku": "S9125-2",
+        "quantity": 1,
+        "price": 229,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D54:F54"
+      },
+      {
+        "sku": "S9125-2",
+        "quantity": 2,
+        "price": 359,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D54:F54"
+      },
+      {
+        "sku": "S9125-2",
+        "quantity": 3,
+        "price": 440,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D54:F54"
+      },
+      {
+        "sku": "S9125-3",
+        "quantity": 1,
+        "price": 229,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D55:F55"
+      },
+      {
+        "sku": "S9125-3",
+        "quantity": 2,
+        "price": 359,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D55:F55"
+      },
+      {
+        "sku": "S9125-3",
+        "quantity": 3,
+        "price": 440,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D55:F55"
+      },
+      {
+        "sku": "BL28-01",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-01",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-01",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-02",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-02",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-02",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-03",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-03",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-03",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-04",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-04",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-04",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-05",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-05",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-05",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-06",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-06",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-06",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-07",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-07",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-07",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-08",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-08",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-08",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-09",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-09",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-09",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-10",
+        "quantity": 1,
+        "price": 299,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-10",
+        "quantity": 2,
+        "price": 466,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "BL28-10",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B42:D42"
+      },
+      {
+        "sku": "LG8001-1",
+        "quantity": 1,
+        "price": 180,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D67:F67"
+      },
+      {
+        "sku": "LG8001-1",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D67:F67"
+      },
+      {
+        "sku": "LG8001-1",
+        "quantity": 3,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D67:F67"
+      },
+      {
+        "sku": "LG8001-2",
+        "quantity": 1,
+        "price": 180,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D68:F68"
+      },
+      {
+        "sku": "LG8001-2",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D68:F68"
+      },
+      {
+        "sku": "LG8001-2",
+        "quantity": 3,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D68:F68"
+      },
+      {
+        "sku": "LG8001-3",
+        "quantity": 1,
+        "price": 180,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D69:F69"
+      },
+      {
+        "sku": "LG8001-3",
+        "quantity": 2,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D69:F69"
+      },
+      {
+        "sku": "LG8001-3",
+        "quantity": 3,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D69:F69"
+      },
+      {
+        "sku": "L250410",
+        "quantity": 1,
+        "price": 270,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D73:F73"
+      },
+      {
+        "sku": "L250410",
+        "quantity": 2,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D73:F73"
+      },
+      {
+        "sku": "L250410",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D73:F73"
+      },
+      {
+        "sku": "L250411",
+        "quantity": 1,
+        "price": 270,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D74:F74"
+      },
+      {
+        "sku": "L250411",
+        "quantity": 2,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D74:F74"
+      },
+      {
+        "sku": "L250411",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D74:F74"
+      },
+      {
+        "sku": "L251212",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D75:F75"
+      },
+      {
+        "sku": "L251212",
+        "quantity": 2,
+        "price": 480,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D75:F75"
+      },
+      {
+        "sku": "L251212",
+        "quantity": 3,
+        "price": 320,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D75:F75"
+      },
+      {
+        "sku": "L250413",
+        "quantity": 1,
+        "price": 190,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D76:F76"
+      },
+      {
+        "sku": "L250413",
+        "quantity": 2,
+        "price": 320,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D76:F76"
+      },
+      {
+        "sku": "L250413",
+        "quantity": 3,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D76:F76"
+      },
+      {
+        "sku": "L250400",
+        "quantity": 1,
+        "price": 710,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B51:D51"
+      },
+      {
+        "sku": "L250400",
+        "quantity": 2,
+        "price": 1206,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B51:D51"
+      },
+      {
+        "sku": "L250400",
+        "quantity": 3,
+        "price": 1474,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B51:D51"
+      },
+      {
+        "sku": "L250401",
+        "quantity": 1,
+        "price": 830,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D77:F77"
+      },
+      {
+        "sku": "L250401",
+        "quantity": 2,
+        "price": 1500,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D77:F77"
+      },
+      {
+        "sku": "L250401",
+        "quantity": 3,
+        "price": 2100,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D77:F77"
+      },
+      {
+        "sku": "L141106",
+        "quantity": 1,
+        "price": 190,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D78:F78"
+      },
+      {
+        "sku": "L141106",
+        "quantity": 2,
+        "price": 300,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D78:F78"
+      },
+      {
+        "sku": "L141106",
+        "quantity": 3,
+        "price": 270,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D78:F78"
+      },
+      {
+        "sku": "L141107",
+        "quantity": 1,
+        "price": 190,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D79:F79"
+      },
+      {
+        "sku": "L141107",
+        "quantity": 2,
+        "price": 300,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D79:F79"
+      },
+      {
+        "sku": "L141107",
+        "quantity": 3,
+        "price": 270,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D79:F79"
+      },
+      {
+        "sku": "L141108",
+        "quantity": 1,
+        "price": 200,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D80:F80"
+      },
+      {
+        "sku": "L141108",
+        "quantity": 2,
+        "price": 320,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D80:F80"
+      },
+      {
+        "sku": "L141108",
+        "quantity": 3,
+        "price": 290,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D80:F80"
+      },
+      {
+        "sku": "L141109",
+        "quantity": 1,
+        "price": 140,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D81:F81"
+      },
+      {
+        "sku": "L141109",
+        "quantity": 2,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D81:F81"
+      },
+      {
+        "sku": "L141109",
+        "quantity": 3,
+        "price": 240,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D81:F81"
+      },
+      {
+        "sku": "L141111",
+        "quantity": 1,
+        "price": 420,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B57:D57"
+      },
+      {
+        "sku": "L141111",
+        "quantity": 2,
+        "price": 684,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B57:D57"
+      },
+      {
+        "sku": "L141111",
+        "quantity": 3,
+        "price": 836,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B57:D57"
+      },
+      {
+        "sku": "L141110",
+        "quantity": 1,
+        "price": 690,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D82:F82"
+      },
+      {
+        "sku": "L141110",
+        "quantity": 2,
+        "price": 1240,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D82:F82"
+      },
+      {
+        "sku": "L141110",
+        "quantity": 3,
+        "price": 1700,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D82:F82"
+      },
+      {
+        "sku": "SZ10-G",
+        "quantity": 1,
+        "price": 95,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-G",
+        "quantity": 2,
+        "price": 160,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-G",
+        "quantity": 3,
+        "price": 210,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-R",
+        "quantity": 1,
+        "price": 95,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-R",
+        "quantity": 2,
+        "price": 160,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-R",
+        "quantity": 3,
+        "price": 210,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-V",
+        "quantity": 1,
+        "price": 95,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-V",
+        "quantity": 2,
+        "price": 160,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SZ10-V",
+        "quantity": 3,
+        "price": 210,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D83:F83"
+      },
+      {
+        "sku": "SD37473",
+        "quantity": 1,
+        "price": 180,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D89:F89"
+      },
+      {
+        "sku": "SD37473",
+        "quantity": 2,
+        "price": 320,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D89:F89"
+      },
+      {
+        "sku": "SD37473",
+        "quantity": 3,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D89:F89"
+      },
+      {
+        "sku": "ME1010",
+        "quantity": 1,
+        "price": 265,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D99:F99"
+      },
+      {
+        "sku": "ME1010",
+        "quantity": 2,
+        "price": 450,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D99:F99"
+      },
+      {
+        "sku": "ME1010",
+        "quantity": 3,
+        "price": 560,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D99:F99"
+      },
+      {
+        "sku": "FB35694",
+        "quantity": 1,
+        "price": 275,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D101:F101"
+      },
+      {
+        "sku": "FB35694",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D101:F101"
+      },
+      {
+        "sku": "FB35694",
+        "quantity": 3,
+        "price": 630,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D101:F101"
+      },
+      {
+        "sku": "FB35713",
+        "quantity": 1,
+        "price": 249,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D102:F102"
+      },
+      {
+        "sku": "FB35713",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D102:F102"
+      },
+      {
+        "sku": "FB35713",
+        "quantity": 3,
+        "price": 550,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D102:F102"
+      },
+      {
+        "sku": "EMS01",
+        "quantity": 1,
+        "price": 730,
+        "deliveryIncluded": false,
+        "status": "inactive",
+        "sourceId": "Price!B66:D66"
+      },
+      {
+        "sku": "EMS01",
+        "quantity": 2,
+        "price": 1242,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B66:D66"
+      },
+      {
+        "sku": "EMS01",
+        "quantity": 3,
+        "price": 1518,
+        "deliveryIncluded": true,
+        "status": "inactive",
+        "sourceId": "Price!B66:D66"
+      },
+      {
+        "sku": "W-502B",
+        "quantity": 1,
+        "price": 680,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D104:F104"
+      },
+      {
+        "sku": "W-502B",
+        "quantity": 2,
+        "price": 1200,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D104:F104"
+      },
+      {
+        "sku": "W-502B",
+        "quantity": 3,
+        "price": 1650,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D104:F104"
+      },
+      {
+        "sku": "W-618D",
+        "quantity": 1,
+        "price": 460,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D106:F106"
+      },
+      {
+        "sku": "W-618D",
+        "quantity": 2,
+        "price": 850,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D106:F106"
+      },
+      {
+        "sku": "W-618D",
+        "quantity": 3,
+        "price": 1170,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D106:F106"
+      },
+      {
+        "sku": "124085",
+        "quantity": 1,
+        "price": 545,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D107:F107"
+      },
+      {
+        "sku": "124085",
+        "quantity": 2,
+        "price": 990,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D107:F107"
+      },
+      {
+        "sku": "124085",
+        "quantity": 3,
+        "price": 1200,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D107:F107"
+      },
+      {
+        "sku": "10139602",
+        "quantity": 1,
+        "price": 630,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D108:F108"
+      },
+      {
+        "sku": "10139602",
+        "quantity": 2,
+        "price": 1130,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D108:F108"
+      },
+      {
+        "sku": "10139602",
+        "quantity": 3,
+        "price": 1470,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D108:F108"
+      },
+      {
+        "sku": "10441102",
+        "quantity": 1,
+        "price": 490,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D109:F109"
+      },
+      {
+        "sku": "10441102",
+        "quantity": 2,
+        "price": 800,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D109:F109"
+      },
+      {
+        "sku": "10441102",
+        "quantity": 3,
+        "price": 1078,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D109:F109"
+      },
+      {
+        "sku": "104281",
+        "quantity": 1,
+        "price": 360,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D110:F110"
+      },
+      {
+        "sku": "104281",
+        "quantity": 2,
+        "price": 640,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D110:F110"
+      },
+      {
+        "sku": "104281",
+        "quantity": 3,
+        "price": 900,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D110:F110"
+      },
+      {
+        "sku": "FB31280",
+        "quantity": 1,
+        "price": 189,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D115:F115"
+      },
+      {
+        "sku": "FB31280",
+        "quantity": 2,
+        "price": 300,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D115:F115"
+      },
+      {
+        "sku": "FB31280",
+        "quantity": 3,
+        "price": 360,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D115:F115"
+      },
+      {
+        "sku": "FB34239",
+        "quantity": 1,
+        "price": 96,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D116:F116"
+      },
+      {
+        "sku": "FB34239",
+        "quantity": 2,
+        "price": 150,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D116:F116"
+      },
+      {
+        "sku": "FB34239",
+        "quantity": 3,
+        "price": 180,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D116:F116"
+      },
+      {
+        "sku": "SH0001",
+        "quantity": 1,
+        "price": 240,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D117:F117"
+      },
+      {
+        "sku": "SH0001",
+        "quantity": 2,
+        "price": 400,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D117:F117"
+      },
+      {
+        "sku": "SH0001",
+        "quantity": 3,
+        "price": 525,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D117:F117"
+      },
+      {
+        "sku": "W1001",
+        "quantity": 1,
+        "price": 78,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1001",
+        "quantity": 2,
+        "price": 120,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1001",
+        "quantity": 3,
+        "price": 150,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1002",
+        "quantity": 1,
+        "price": 78,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1002",
+        "quantity": 2,
+        "price": 120,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1002",
+        "quantity": 3,
+        "price": 150,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1003",
+        "quantity": 1,
+        "price": 78,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1003",
+        "quantity": 2,
+        "price": 120,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1003",
+        "quantity": 3,
+        "price": 150,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1004",
+        "quantity": 1,
+        "price": 78,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1004",
+        "quantity": 2,
+        "price": 120,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1004",
+        "quantity": 3,
+        "price": 150,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1005",
+        "quantity": 1,
+        "price": 78,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1005",
+        "quantity": 2,
+        "price": 120,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "W1005",
+        "quantity": 3,
+        "price": 150,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D120:F120"
+      },
+      {
+        "sku": "111157",
+        "quantity": 1,
+        "price": 490,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D111:F111"
+      },
+      {
+        "sku": "111157",
+        "quantity": 2,
+        "price": 840,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D111:F111"
+      },
+      {
+        "sku": "111157",
+        "quantity": 3,
+        "price": 1140,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D111:F111"
+      },
+      {
+        "sku": "111161",
+        "quantity": 1,
+        "price": 380,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D112:F112"
+      },
+      {
+        "sku": "111161",
+        "quantity": 2,
+        "price": 640,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D112:F112"
+      },
+      {
+        "sku": "111161",
+        "quantity": 3,
+        "price": 840,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D112:F112"
+      },
+      {
+        "sku": "211058-1",
+        "quantity": 1,
+        "price": 330,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D30:F30"
+      },
+      {
+        "sku": "211058-1",
+        "quantity": 2,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D30:F30"
+      },
+      {
+        "sku": "211058-1",
+        "quantity": 3,
+        "price": 720,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D30:F30"
+      },
+      {
+        "sku": "211058-2",
+        "quantity": 1,
+        "price": 330,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D30:F30"
+      },
+      {
+        "sku": "211058-2",
+        "quantity": 2,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D30:F30"
+      },
+      {
+        "sku": "211058-2",
+        "quantity": 3,
+        "price": 720,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D30:F30"
+      },
+      {
+        "sku": "215009",
+        "quantity": 1,
+        "price": 360,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D28:F28"
+      },
+      {
+        "sku": "215009",
+        "quantity": 2,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D28:F28"
+      },
+      {
+        "sku": "215009",
+        "quantity": 3,
+        "price": 795,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D28:F28"
+      },
+      {
+        "sku": "36055-1",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-1",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-1",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-2",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-2",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-2",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-3",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-3",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-3",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-4",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-4",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-4",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-5",
+        "quantity": 1,
+        "price": 289,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-5",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "36055-5",
+        "quantity": 3,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D29:F29"
+      },
+      {
+        "sku": "AC2041",
+        "quantity": 1,
+        "price": 269,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D100:F100"
+      },
+      {
+        "sku": "AC2041",
+        "quantity": 2,
+        "price": 470,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D100:F100"
+      },
+      {
+        "sku": "AC2041",
+        "quantity": 3,
+        "price": 585,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D100:F100"
+      },
+      {
+        "sku": "AC218-4",
+        "quantity": 1,
+        "price": 238,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D85:F85"
+      },
+      {
+        "sku": "AC218-4",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D85:F85"
+      },
+      {
+        "sku": "AC218-4",
+        "quantity": 3,
+        "price": 540,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D85:F85"
+      },
+      {
+        "sku": "BL28-101",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D56:F56"
+      },
+      {
+        "sku": "BL28-101",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D56:F56"
+      },
+      {
+        "sku": "BL28-101",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D56:F56"
+      },
+      {
+        "sku": "BL28-102",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D57:F57"
+      },
+      {
+        "sku": "BL28-102",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D57:F57"
+      },
+      {
+        "sku": "BL28-102",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D57:F57"
+      },
+      {
+        "sku": "BL28-103",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D58:F58"
+      },
+      {
+        "sku": "BL28-103",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D58:F58"
+      },
+      {
+        "sku": "BL28-103",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D58:F58"
+      },
+      {
+        "sku": "BL28-104",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D59:F59"
+      },
+      {
+        "sku": "BL28-104",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D59:F59"
+      },
+      {
+        "sku": "BL28-104",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D59:F59"
+      },
+      {
+        "sku": "BL28-105",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D60:F60"
+      },
+      {
+        "sku": "BL28-105",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D60:F60"
+      },
+      {
+        "sku": "BL28-105",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D60:F60"
+      },
+      {
+        "sku": "BL28-106",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D61:F61"
+      },
+      {
+        "sku": "BL28-106",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D61:F61"
+      },
+      {
+        "sku": "BL28-106",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D61:F61"
+      },
+      {
+        "sku": "BL28-107",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D62:F62"
+      },
+      {
+        "sku": "BL28-107",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D62:F62"
+      },
+      {
+        "sku": "BL28-107",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D62:F62"
+      },
+      {
+        "sku": "BL28-108",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D63:F63"
+      },
+      {
+        "sku": "BL28-108",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D63:F63"
+      },
+      {
+        "sku": "BL28-108",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D63:F63"
+      },
+      {
+        "sku": "BL28-109",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D64:F64"
+      },
+      {
+        "sku": "BL28-109",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D64:F64"
+      },
+      {
+        "sku": "BL28-109",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D64:F64"
+      },
+      {
+        "sku": "BL28-110",
+        "quantity": 1,
+        "price": 280,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D65:F65"
+      },
+      {
+        "sku": "BL28-110",
+        "quantity": 2,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D65:F65"
+      },
+      {
+        "sku": "BL28-110",
+        "quantity": 3,
+        "price": 490,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D65:F65"
+      },
+      {
+        "sku": "DS5194-1",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D90:F90"
+      },
+      {
+        "sku": "DS5194-1",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D90:F90"
+      },
+      {
+        "sku": "DS5194-1",
+        "quantity": 3,
+        "price": 450,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D90:F90"
+      },
+      {
+        "sku": "DS5203",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D86:F86"
+      },
+      {
+        "sku": "DS5203",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D86:F86"
+      },
+      {
+        "sku": "DS5203",
+        "quantity": 3,
+        "price": 580,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D86:F86"
+      },
+      {
+        "sku": "DS5205",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D87:F87"
+      },
+      {
+        "sku": "DS5205",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D87:F87"
+      },
+      {
+        "sku": "DS5205",
+        "quantity": 3,
+        "price": 450,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D87:F87"
+      },
+      {
+        "sku": "DS5591",
+        "quantity": 1,
+        "price": 265,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D71:F71"
+      },
+      {
+        "sku": "DS5591",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D71:F71"
+      },
+      {
+        "sku": "DS5591",
+        "quantity": 3,
+        "price": 599,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D71:F71"
+      },
+      {
+        "sku": "DS5776",
+        "quantity": 1,
+        "price": 265,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D91:F91"
+      },
+      {
+        "sku": "DS5776",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D91:F91"
+      },
+      {
+        "sku": "DS5776",
+        "quantity": 3,
+        "price": 585,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D91:F91"
+      },
+      {
+        "sku": "DS5777",
+        "quantity": 1,
+        "price": 265,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D92:F92"
+      },
+      {
+        "sku": "DS5777",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D92:F92"
+      },
+      {
+        "sku": "DS5777",
+        "quantity": 3,
+        "price": 585,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D92:F92"
+      },
+      {
+        "sku": "DS5778",
+        "quantity": 1,
+        "price": 265,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D93:F93"
+      },
+      {
+        "sku": "DS5778",
+        "quantity": 2,
+        "price": 460,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D93:F93"
+      },
+      {
+        "sku": "DS5778",
+        "quantity": 3,
+        "price": 585,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D93:F93"
+      },
+      {
+        "sku": "EMS001",
+        "quantity": 1,
+        "price": 690,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D105:F105"
+      },
+      {
+        "sku": "EMS001",
+        "quantity": 2,
+        "price": 1250,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D105:F105"
+      },
+      {
+        "sku": "EMS001",
+        "quantity": 3,
+        "price": 1650,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D105:F105"
+      },
+      {
+        "sku": "FB18452",
+        "quantity": 1,
+        "price": 256,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D88:F88"
+      },
+      {
+        "sku": "FB18452",
+        "quantity": 2,
+        "price": 440,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D88:F88"
+      },
+      {
+        "sku": "FB18452",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D88:F88"
+      },
+      {
+        "sku": "FB32873-1",
+        "quantity": 1,
+        "price": 330,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D95:F95"
+      },
+      {
+        "sku": "FB32873-1",
+        "quantity": 2,
+        "price": 580,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D95:F95"
+      },
+      {
+        "sku": "FB32873-1",
+        "quantity": 3,
+        "price": 795,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D95:F95"
+      },
+      {
+        "sku": "FB32873-2",
+        "quantity": 1,
+        "price": 330,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D96:F96"
+      },
+      {
+        "sku": "FB32873-2",
+        "quantity": 2,
+        "price": 580,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D96:F96"
+      },
+      {
+        "sku": "FB32873-2",
+        "quantity": 3,
+        "price": 795,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D96:F96"
+      },
+      {
+        "sku": "FB32873-3",
+        "quantity": 1,
+        "price": 330,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D97:F97"
+      },
+      {
+        "sku": "FB32873-3",
+        "quantity": 2,
+        "price": 580,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D97:F97"
+      },
+      {
+        "sku": "FB32873-3",
+        "quantity": 3,
+        "price": 795,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D97:F97"
+      },
+      {
+        "sku": "FB32873-4",
+        "quantity": 1,
+        "price": 330,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D98:F98"
+      },
+      {
+        "sku": "FB32873-4",
+        "quantity": 2,
+        "price": 580,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D98:F98"
+      },
+      {
+        "sku": "FB32873-4",
+        "quantity": 3,
+        "price": 795,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D98:F98"
+      },
+      {
+        "sku": "FB345550",
+        "quantity": 1,
+        "price": 320,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D4:F4"
+      },
+      {
+        "sku": "FB345550",
+        "quantity": 2,
+        "price": 540,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D4:F4"
+      },
+      {
+        "sku": "FB345550",
+        "quantity": 3,
+        "price": 690,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D4:F4"
+      },
+      {
+        "sku": "GJ6506",
+        "quantity": 1,
+        "price": 259,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D70:F70"
+      },
+      {
+        "sku": "GJ6506",
+        "quantity": 2,
+        "price": 430,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D70:F70"
+      },
+      {
+        "sku": "GJ6506",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D70:F70"
+      },
+      {
+        "sku": "ME5010",
+        "quantity": 1,
+        "price": 330,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D10:F10"
+      },
+      {
+        "sku": "ME5010",
+        "quantity": 2,
+        "price": 540,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D10:F10"
+      },
+      {
+        "sku": "ME5010",
+        "quantity": 3,
+        "price": 699,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D10:F10"
+      },
+      {
+        "sku": "PM6863-AC",
+        "quantity": 1,
+        "price": 239,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D8:F8"
+      },
+      {
+        "sku": "PM6863-AC",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D8:F8"
+      },
+      {
+        "sku": "PM6863-AC",
+        "quantity": 3,
+        "price": 555,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D8:F8"
+      },
+      {
+        "sku": "PM6931",
+        "quantity": 1,
+        "price": 345,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D72:F72"
+      },
+      {
+        "sku": "PM6931",
+        "quantity": 2,
+        "price": 590,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D72:F72"
+      },
+      {
+        "sku": "PM6931",
+        "quantity": 3,
+        "price": 760,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D72:F72"
+      },
+      {
+        "sku": "SD11509",
+        "quantity": 1,
+        "price": 240,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D13:F13"
+      },
+      {
+        "sku": "SD11509",
+        "quantity": 2,
+        "price": 420,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D13:F13"
+      },
+      {
+        "sku": "SD11509",
+        "quantity": 3,
+        "price": 520,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D13:F13"
+      },
+      {
+        "sku": "SD12305",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D12:F12"
+      },
+      {
+        "sku": "SD12305",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D12:F12"
+      },
+      {
+        "sku": "SD12305",
+        "quantity": 3,
+        "price": 510,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D12:F12"
+      },
+      {
+        "sku": "SD12308",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D11:F11"
+      },
+      {
+        "sku": "SD12308",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D11:F11"
+      },
+      {
+        "sku": "SD12308",
+        "quantity": 3,
+        "price": 510,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D11:F11"
+      },
+      {
+        "sku": "SD50721",
+        "quantity": 1,
+        "price": 249,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D15:F15"
+      },
+      {
+        "sku": "SD50721",
+        "quantity": 2,
+        "price": 440,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D15:F15"
+      },
+      {
+        "sku": "SD50721",
+        "quantity": 3,
+        "price": 549,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D15:F15"
+      },
+      {
+        "sku": "SD51209",
+        "quantity": 1,
+        "price": 218,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D9:F9"
+      },
+      {
+        "sku": "SD51209",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D9:F9"
+      },
+      {
+        "sku": "SD51209",
+        "quantity": 3,
+        "price": 525,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D9:F9"
+      },
+      {
+        "sku": "SD58031",
+        "quantity": 1,
+        "price": 320,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D18:F18"
+      },
+      {
+        "sku": "SD58031",
+        "quantity": 2,
+        "price": 560,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D18:F18"
+      },
+      {
+        "sku": "SD58031",
+        "quantity": 3,
+        "price": 749,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D18:F18"
+      },
+      {
+        "sku": "SD80519",
+        "quantity": 1,
+        "price": 260,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D94:F94"
+      },
+      {
+        "sku": "SD80519",
+        "quantity": 2,
+        "price": 450,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D94:F94"
+      },
+      {
+        "sku": "SD80519",
+        "quantity": 3,
+        "price": 570,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D94:F94"
+      },
+      {
+        "sku": "SH0010",
+        "quantity": 1,
+        "price": 230,
+        "deliveryIncluded": false,
+        "status": "active",
+        "sourceId": "Price!D118:F118"
+      },
+      {
+        "sku": "SH0010",
+        "quantity": 2,
+        "price": 390,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D118:F118"
+      },
+      {
+        "sku": "SH0010",
+        "quantity": 3,
+        "price": 505,
+        "deliveryIncluded": true,
+        "status": "active",
+        "sourceId": "Price!D118:F118"
+      }
+    ],
+    "upsellRules": [
+      {
+        "id": "UC-01",
+        "tip": "Upsell același SKU",
+        "conditie": "Clientul a ales 1 bucată, SKU-ul are preț și ofertele pentru 2/3 bucăți sunt calculate.",
+        "actiune": "Prezintă o singură dată opțiunea de 2 sau 3 bucăți cu valoarea exactă din master.",
+        "blocare": "Nu recalcula și nu modifica oferta reclamei identificate.",
+        "status": "ACTIV",
+        "sursa": "Master SKU-Preț-Oferte"
+      },
+      {
+        "id": "UC-02",
+        "tip": "Cross-sell",
+        "conditie": "Există o pereche APROBATĂ, produsul complementar este în stoc și răspunde nevoii declarate.",
+        "actiune": "Confirmă comanda de bază, pune o întrebare de diagnostic, propune un singur complement, explică legătura într-o frază și întreabă «Îl adaug?». ",
+        "blocare": "Fără pereche aprobată, nevoie declarată sau stoc live: nu propune.",
+        "status": "ACTIV",
+        "sursa": "Manual operator 2026 + DB live"
+      },
+      {
+        "id": "UC-03",
+        "tip": "Limită apel",
+        "conditie": "Clientul refuză prima recomandare.",
+        "actiune": "Reformulează o singură dată sau oferă o singură alternativă numai dacă răspunsul arată altă nevoie.",
+        "blocare": "După al doilea refuz, oprește upsell-ul și confirmă comanda inițială.",
+        "status": "ACTIV",
+        "sursa": "Manual operator 2026"
+      },
+      {
+        "id": "UC-04",
+        "tip": "Set complet",
+        "conditie": "Comanda conține deja toate componentele setului/rutinei aprobate.",
+        "actiune": "Nu mai recomanda alt set cu aceeași funcție și nu dubla componentele.",
+        "blocare": "Blochează orice recomandare marcată REDUNDANT pentru setul curent.",
+        "status": "ACTIV",
+        "sursa": "Checklist B02, punctul 117"
+      },
+      {
+        "id": "UC-05",
+        "tip": "Set parțial",
+        "conditie": "Comanda conține o parte dintr-un set aprobat.",
+        "actiune": "Poate recomanda numai componenta lipsă cu prioritatea cea mai mare.",
+        "blocare": "Nu recomanda întregul set peste produsele deja comandate.",
+        "status": "ACTIV",
+        "sursa": "Checklist B02, punctul 117"
+      },
+      {
+        "id": "UC-06",
+        "tip": "Pachete mixte",
+        "conditie": "Clientul cere produse diferite într-o ofertă.",
+        "actiune": "Predă operatorului pentru prețul final.",
+        "blocare": "Nu aplica formula pentru produse identice și nu inventa reducerea.",
+        "status": "ACTIV",
+        "sursa": "DECISIONS.md"
+      },
+      {
+        "id": "UC-07",
+        "tip": "Ordinea răspunsului",
+        "conditie": "Comanda de bază este clară.",
+        "actiune": "Confirmă produsul principal, apoi propune cel mult un upsell/cross-sell.",
+        "blocare": "Nu condiționa confirmarea comenzii de acceptarea produsului suplimentar.",
+        "status": "ACTIV",
+        "sursa": "Manual comercial recuperat"
+      },
+      {
+        "id": "UC-08",
+        "tip": "Trasabilitate",
+        "conditie": "Un produs este adăugat prin operator/upsell.",
+        "actiune": "Înregistrează linia cu sursa O și păstrează același ID de comandă.",
+        "blocare": "Nu rescrie sursa produsului inițial.",
+        "status": "ACTIV",
+        "sursa": "DATA_DICTIONARY_V1.md"
+      },
+      {
+        "id": "UC-09",
+        "tip": "Lipsă informație",
+        "conditie": "SKU, preț, stoc, utilizare sau perechea aprobată lipsește.",
+        "actiune": "Nu face recomandarea; predă operatorului numai dacă este necesar pentru comanda curentă.",
+        "blocare": "Nu completa prin asemănarea denumirilor.",
+        "status": "ACTIV",
+        "sursa": "Control afirmații"
+      },
+      {
+        "id": "ID pereche",
+        "tip": "Produs principal",
+        "conditie": "SKU principal",
+        "actiune": "Complement aprobat",
+        "blocare": "SKU complement",
+        "status": "Întrebarea de diagnostic",
+        "sursa": "Regula de recomandare"
+      },
+      {
+        "id": "PAIR-01",
+        "tip": "Cremă pentru călcâie / polizor",
+        "conditie": "ME1010 / 111157 / 111161",
+        "actiune": "Polizor / cremă pentru călcâie",
+        "blocare": "111157 / 111161 / ME1010",
+        "status": "Problema este doar pielea crăpată sau aveți și piele foarte îngroșată?",
+        "sursa": "Pentru piele crăpată/îngroșată: polizorul îndepărtează mecanic pielea aspră, apoi crema se aplică pe pielea curată și uscată. Dacă există miros ori durere, nu forța această pereche; urmează ramura separată din manual."
+      },
+      {
+        "id": "PAIR-02",
+        "tip": "Periuță electrică",
+        "conditie": "10441102",
+        "actiune": "O singură pastă de dinți",
+        "blocare": "FB31280 / FB34239",
+        "status": "Vă interesează mai mult igiena zilnică sau albirea?",
+        "sursa": "Alege o singură pastă potrivită răspunsului. Nu prezenta produsul ca tratament medical și nu promite lipsa riscului de alergie."
+      },
+      {
+        "id": "PAIR-03",
+        "tip": "Paletă de fard",
+        "conditie": "202023-1 / 202023-2 / 202023-3",
+        "actiune": "Un singur rimel",
+        "blocare": "201002 / 201029 / ME4010",
+        "status": "Folosiți și rimel în rutina de machiaj a ochilor?",
+        "sursa": "Dacă răspunsul este da, recomandă un singur rimel disponibil. Nu enumera toate variantele și nu continua după al doilea refuz."
+      }
+    ]
+  }
+}

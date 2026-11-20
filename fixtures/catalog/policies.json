@@ -1,0 +1,1628 @@
+{
+  "source": {
+    "workbookPath": "D:\\AI Projects\\skin-look-business-os\\outputs\\01a0f0fc-3d1d-7572-9488-ad90fcd703a9\\B02_product_price_offer_master_v1.xlsx",
+    "sha256": "E209EA712C10A0BA4596658C36E7FF2EABCDE1A58F4E65D8F54C460BDFA76D5F"
+  },
+  "policies": {
+    "usageBySku": [
+      {
+        "sku": "SD40985",
+        "denumire_canonica": "Crema Avocado",
+        "instructiune_verificata": "Aplică o cantitate moderată pe față și gât, dimineața și/sau seara, pe pielea curățată, și masează ușor până la absorbție completă. Pentru rezultate optime, folosește zilnic.",
+        "status": "OK",
+        "sursa": "Price!B4:D4",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "SD42392",
+        "denumire_canonica": "Crema trandafir",
+        "instructiune_verificata": "Pe pielea curățată, aplică o cantitate moderată de cremă pe față și gât, masează ușor până la absorbție completă. Poate fi utilizată dimineața și/sau seara, în funcție de nevoi.",
+        "status": "OK",
+        "sursa": "Price!B5:D5",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "SD80939",
+        "denumire_canonica": "Crema dragon",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B6,D6 + skin-look.com (descriere oficială)",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "SD50738",
+        "denumire_canonica": "Fond de ten SPF",
+        "instructiune_verificata": "Aplică 1–2 pompițe pe tenul curat. Întinde uniform. Poate fi folosită singură, pentru un look natural, sau ca bază sub fondul de ten.",
+        "status": "OK",
+        "sursa": "Price!B7:D7",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "SD38180",
+        "denumire_canonica": "crema solara",
+        "instructiune_verificata": "Aplică pe față și gât cu 15–20 minute înainte de expunerea la soare. Reaplică la 2–3 ore dacă ești mult timp în exterior. Ideal pentru Persoane care caută protecție solară puternică, dar și un tratament anti-aging zilnic, datorită colagenului activ. Perfect pentru ten normal, uscat, mixt sau matur.",
+        "status": "OK",
+        "sursa": "Price!B8:D8",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "SD31929",
+        "denumire_canonica": "Crema SPF colagen 40ml",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B9:D9",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "SD46276",
+        "denumire_canonica": "Crema de fata cu colagen",
+        "instructiune_verificata": "Aplică o cantitate mică pe fața curată și masează ușor până la absorbție completă.",
+        "status": "OK",
+        "sursa": "Price!B10:D10",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "H801-1",
+        "denumire_canonica": "Fond de ten BB",
+        "instructiune_verificata": "Presezi ușor burețelul în cushion, apoi tapotezi pe față până când tenul devine uniform și neted.",
+        "status": "OK",
+        "sursa": "Price!B13:D13",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "H801-2",
+        "denumire_canonica": "Fond de ten BB",
+        "instructiune_verificata": "Presezi ușor burețelul în cushion, apoi tapotezi pe față până când tenul devine uniform și neted.",
+        "status": "OK",
+        "sursa": "Price!B13:D13",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "C435-1",
+        "denumire_canonica": "Stick Kakashow",
+        "instructiune_verificata": "Aplică stick-ul direct pe zonele cu nevoie de acoperire (față, obraji, frunte) și estompează cu pensulă pentru un aspect uniform și natural. Pentru acoperire mai intensă, repetă stratificarea.",
+        "status": "OK",
+        "sursa": "Price!B14:D14",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "C435-2",
+        "denumire_canonica": "Stick Kakashow",
+        "instructiune_verificata": "Aplică stick-ul direct pe zonele cu nevoie de acoperire (față, obraji, frunte) și estompează cu pensulă pentru un aspect uniform și natural. Pentru acoperire mai intensă, repetă stratificarea.",
+        "status": "OK",
+        "sursa": "Price!B14:D14",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX2016-1",
+        "denumire_canonica": "Fond de ten Geocomo cu rezerva",
+        "instructiune_verificata": "Deschide compactul și umezește ușor aplicatorul tip puff. Apasă ușor pe burete pentru a extrage produsul din coushin. Tapotează ușor pe față pentru a distribui fondul de ten uniform. Reaplică ușor în zonele unde vrei mai multă acoperire.",
+        "status": "OK",
+        "sursa": "Price!B15:D15",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX2016-2",
+        "denumire_canonica": "Fond de ten Geocomo cu rezerva",
+        "instructiune_verificata": "Deschide compactul și umezește ușor aplicatorul tip puff. Apasă ușor pe burete pentru a extrage produsul din coushin. Tapotează ușor pe față pentru a distribui fondul de ten uniform. Reaplică ușor în zonele unde vrei mai multă acoperire.",
+        "status": "OK",
+        "sursa": "Price!B16:D16",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME3010-1",
+        "denumire_canonica": "BB crem 894",
+        "instructiune_verificata": "Aplică 1–2 pompițe pe față și estompează cu degetele, buretele sau pensula. Reaplică pentru acoperire mai mare.",
+        "status": "OK",
+        "sursa": "Price!B17:D17",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME3010-2",
+        "denumire_canonica": "BB crem 887",
+        "instructiune_verificata": "Aplică 1–2 pompițe pe față și estompează cu degetele, buretele sau pensula. Reaplică pentru acoperire mai mare.",
+        "status": "OK",
+        "sursa": "Price!B17:D17",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME3010-3",
+        "denumire_canonica": "BB crem 557",
+        "instructiune_verificata": "Aplică 1–2 pompițe pe față și estompează cu degetele, buretele sau pensula. Reaplică pentru acoperire mai mare.",
+        "status": "OK",
+        "sursa": "Price!B17:D17",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME3020-1",
+        "denumire_canonica": "Perna cu crema Cushion",
+        "instructiune_verificata": "Apasă ușor aplicatorul pe buretele cushion și aplică pe față prin tapotare pentru distribuirea uniformă a fondului de ten.",
+        "status": "OK",
+        "sursa": "Price!B18:D18",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME3020-2",
+        "denumire_canonica": "Perna cu crema Cushion",
+        "instructiune_verificata": "Apasă ușor aplicatorul pe buretele cushion și aplică pe față prin tapotare pentru distribuirea uniformă a fondului de ten.",
+        "status": "OK",
+        "sursa": "Price!B18:D18",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "201002",
+        "denumire_canonica": "Rimel rosu",
+        "instructiune_verificata": "Aplică rimelul de la rădăcina genelor spre vârfuri, permițând fibrelor să se prindă şi să alungească genele. Poți aplica 1–2 straturi pentru intensitate mai mare.",
+        "status": "OK",
+        "sursa": "Price!B20:D20",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "201029",
+        "denumire_canonica": "Rimel sur",
+        "instructiune_verificata": "Aplică rimelul de la rădăcina genelor spre vârfuri cu mișcări zig-zag, pentru a acoperi fiecare fir. Reaplică pentru volum și intensitate mai mare.",
+        "status": "OK",
+        "sursa": "Price!B21:D21",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME4010",
+        "denumire_canonica": "Rimel OTWOO",
+        "instructiune_verificata": "Aplică de la rădăcina genelor spre vârf, cu mișcări sus-jos pentru a acoperi fiecare fir. Pentru volum și intensitate mai mare, repetă 1–2 strat(e). Ideal pentru Zile lungi, plimbări, zile active sau ocazii speciale — ori de câte ori vrei ca privirea să fie definită, genele lungi și machiajul rezistent.",
+        "status": "OK",
+        "sursa": "Price!B22:D22",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "202023-1",
+        "denumire_canonica": "Paleta fard",
+        "instructiune_verificata": "Aplici nuanțele mate pentru bază și contur, iar nuanța cu sclipire fină pentru iluminarea centrului pleoapei sau colțului intern al ochiului. Se estompează ușor pentru un efect uniform și elegant. Ideal pentru Machiaj zilnic, ieșiri, evenimente sau orice moment în care vrei ochi mai luminoși, definiți și expresivi.",
+        "status": "OK",
+        "sursa": "Price!B24:D24",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "202023-2",
+        "denumire_canonica": "Paleta fard",
+        "instructiune_verificata": "Aplici nuanțele mate pentru bază și contur, iar nuanța cu sclipire fină pentru iluminarea centrului pleoapei sau colțului intern al ochiului. Se estompează ușor pentru un efect uniform și elegant. Ideal pentru Machiaj zilnic, ieșiri, evenimente sau orice moment în care vrei ochi mai luminoși, definiți și expresivi.",
+        "status": "OK",
+        "sursa": "Price!B24:D24",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "202023-3",
+        "denumire_canonica": "Paleta fard",
+        "instructiune_verificata": "Aplici nuanțele mate pentru bază și contur, iar nuanța cu sclipire fină pentru iluminarea centrului pleoapei sau colțului intern al ochiului. Se estompează ușor pentru un efect uniform și elegant. Ideal pentru Machiaj zilnic, ieșiri, evenimente sau orice moment în care vrei ochi mai luminoși, definiți și expresivi.",
+        "status": "OK",
+        "sursa": "Price!B24:D24",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "8853",
+        "denumire_canonica": "paleta ceara ten",
+        "instructiune_verificata": "Aplică cu pensula sau bureţelul potrivit — poți combina culorile pentru un look subtil sau intensifica pentru un efect dramatic. Estompează bine pentru a obține un",
+        "status": "OK",
+        "sursa": "Price!B25:D25",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "205001-1",
+        "denumire_canonica": "Paleta gene",
+        "instructiune_verificata": "Aplică crema cu air-cushion-ul direct pe sprâncene, apoi modelează ușor cu pensula/spoolie pentru un aspect natural și bine definit. Poți intensifica intensitatea prin aplicare în straturi fine.",
+        "status": "OK",
+        "sursa": "Price!B26:D26",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "205001-2",
+        "denumire_canonica": "Paleta gene",
+        "instructiune_verificata": "Aplică crema cu air-cushion-ul direct pe sprâncene, apoi modelează ușor cu pensula/spoolie pentru un aspect natural și bine definit. Poți intensifica intensitatea prin aplicare în straturi fine.",
+        "status": "OK",
+        "sursa": "Price!B26:D26",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S985-1",
+        "denumire_canonica": "Vopsea+ceara",
+        "instructiune_verificata": "Desenează cu partea cu vopsea unde sprâncenele sunt prea subțiri sau inegale. Estompează ușor cu cealaltă parte (pensulă/spoolie integrată) pentru un aspect natural. Poți retușa oricând în timpul zilei.",
+        "status": "OK",
+        "sursa": "Price!B27:D27",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S985-2",
+        "denumire_canonica": "Vopsea+ceara",
+        "instructiune_verificata": "Desenează cu partea cu vopsea unde sprâncenele sunt prea subțiri sau inegale. Estompează ușor cu cealaltă parte (pensulă/spoolie integrată) pentru un aspect natural. Poți retușa oricând în timpul zilei.",
+        "status": "OK",
+        "sursa": "Price!B27:D27",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S985-3",
+        "denumire_canonica": "Vopsea+ceara",
+        "instructiune_verificata": "Desenează cu partea cu vopsea unde sprâncenele sunt prea subțiri sau inegale. Estompează ușor cu cealaltă parte (pensulă/spoolie integrată) pentru un aspect natural. Poți retușa oricând în timpul zilei.",
+        "status": "OK",
+        "sursa": "Price!B27:D27",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S985-4",
+        "denumire_canonica": "Vopsea+ceara",
+        "instructiune_verificata": "Desenează cu partea cu vopsea unde sprâncenele sunt prea subțiri sau inegale. Estompează ușor cu cealaltă parte (pensulă/spoolie integrată) pentru un aspect natural. Poți retușa oricând în timpul zilei.",
+        "status": "OK",
+        "sursa": "Price!B27:D27",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "G1117",
+        "denumire_canonica": "Set pensule",
+        "instructiune_verificata": "Alege pensula potrivită: pentru aplicare uniformă, pentru estompare, pentru contur, pentru detalii. Aplică fardul cu pensula, apoi estompează treptat pentru un aspect uniform — repetă cu culori diferite sau pentru efect intens. Perfect pentru tine dacă vrei Un machiaj de ochi profesional, fără agitaţie și fără kituri masive: doar tu, fardul preferat și setul de pensule care îți oferă tot ce-ți trebuie. Ideal pentru un magazin ca Cosmelux.eu care vizează eleganță, simplitate și rezultate de calitate.",
+        "status": "OK",
+        "sursa": "Price!B28:D28",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "SD04421",
+        "denumire_canonica": "Ruj igienic",
+        "instructiune_verificata": "Aplică o cantitate mică pe buze ori de câte ori simți uscăciune sau disconfort — de preferat înainte de culcare și ori de câte ori ieși afară. Reaplică după mese sau expunere la vânt/soare. Potrivit dacă vrei Buze hidratate, catifelate, protejate și cu aspect sănătos zi de zi. Un must-have pentru oricine vrea îngrijire simplă, naturală și eficientă — perfect pentru magazinul tău Cosmelux.eu și clientele care apreciază produse cu plante, calitate și",
+        "status": "OK",
+        "sursa": "Price!B30:D30",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1157-1",
+        "denumire_canonica": "Ruj Gege bear",
+        "instructiune_verificata": "Aplică direct pe buze folosind aplicatorul inclus, uniformizează cu vârful degetelor sau pensulă. Poți reaplica pentru intensificarea culorii sau pentru un finish mai glossy. Perfect pentru tine dacă vrei Un look rafinat, buze definite și expresive, cu un produs ușor, elegant și de lungă durată — ideal pentru ziua de muncă, ieșiri sau ocazii speciale.",
+        "status": "OK",
+        "sursa": "Price!B31:D31",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1157-2",
+        "denumire_canonica": "Ruj Gege bear",
+        "instructiune_verificata": "Aplică direct pe buze folosind aplicatorul inclus, uniformizează cu vârful degetelor sau pensulă. Poți reaplica pentru intensificarea culorii sau pentru un finish mai glossy. Perfect pentru tine dacă vrei Un look rafinat, buze definite și expresive, cu un produs ușor, elegant și de lungă durată — ideal pentru ziua de muncă, ieșiri sau ocazii speciale.",
+        "status": "OK",
+        "sursa": "Price!B31:D31",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1157-3",
+        "denumire_canonica": "Ruj Gege bear",
+        "instructiune_verificata": "Aplică direct pe buze folosind aplicatorul inclus, uniformizează cu vârful degetelor sau pensulă. Poți reaplica pentru intensificarea culorii sau pentru un finish mai glossy. Perfect pentru tine dacă vrei Un look rafinat, buze definite și expresive, cu un produs ușor, elegant și de lungă durată — ideal pentru ziua de muncă, ieșiri sau ocazii speciale.",
+        "status": "OK",
+        "sursa": "Price!B31:D31",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1157-4",
+        "denumire_canonica": "Ruj Gege bear",
+        "instructiune_verificata": "Aplică direct pe buze folosind aplicatorul inclus, uniformizează cu vârful degetelor sau pensulă. Poți reaplica pentru intensificarea culorii sau pentru un finish mai glossy. Perfect pentru tine dacă vrei Un look rafinat, buze definite și expresive, cu un produs ușor, elegant și de lungă durată — ideal pentru ziua de muncă, ieșiri sau ocazii speciale.",
+        "status": "OK",
+        "sursa": "Price!B31:D31",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1157-5",
+        "denumire_canonica": "Ruj Gege bear",
+        "instructiune_verificata": "Aplică direct pe buze folosind aplicatorul inclus, uniformizează cu vârful degetelor sau pensulă. Poți reaplica pentru intensificarea culorii sau pentru un finish mai glossy. Perfect pentru tine dacă vrei Un look rafinat, buze definite și expresive, cu un produs ușor, elegant și de lungă durată — ideal pentru ziua de muncă, ieșiri sau ocazii speciale.",
+        "status": "OK",
+        "sursa": "Price!B31:D31",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1157-6",
+        "denumire_canonica": "Ruj Gege bear",
+        "instructiune_verificata": "Aplică direct pe buze folosind aplicatorul inclus, uniformizează cu vârful degetelor sau pensulă. Poți reaplica pentru intensificarea culorii sau pentru un finish mai glossy. Perfect pentru tine dacă vrei Un look rafinat, buze definite și expresive, cu un produs ușor, elegant și de lungă durată — ideal pentru ziua de muncă, ieșiri sau ocazii speciale.",
+        "status": "OK",
+        "sursa": "Price!B31:D31",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S982-1",
+        "denumire_canonica": "Ruj ursulet",
+        "instructiune_verificata": "Aplici direct pe buze, urmărești conturul natural și reaplici pentru intensitate mai mare. Ideal pentru Femei active, care vor un ruj mat de calitate, dar într-un format ultra-comod, mereu la îndemână.",
+        "status": "OK",
+        "sursa": "Price!B32:D32",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S982-2",
+        "denumire_canonica": "Ruj ursulet",
+        "instructiune_verificata": "Aplici direct pe buze, urmărești conturul natural și reaplici pentru intensitate mai mare. Ideal pentru Femei active, care vor un ruj mat de calitate, dar într-un format ultra-comod, mereu la îndemână.",
+        "status": "OK",
+        "sursa": "Price!B32:D32",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S982-3",
+        "denumire_canonica": "Ruj ursulet",
+        "instructiune_verificata": "Aplici direct pe buze, urmărești conturul natural și reaplici pentru intensitate mai mare. Ideal pentru Femei active, care vor un ruj mat de calitate, dar într-un format ultra-comod, mereu la îndemână.",
+        "status": "OK",
+        "sursa": "Price!B32:D32",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S982-4",
+        "denumire_canonica": "Ruj ursulet",
+        "instructiune_verificata": "Aplici direct pe buze, urmărești conturul natural și reaplici pentru intensitate mai mare. Ideal pentru Femei active, care vor un ruj mat de calitate, dar într-un format ultra-comod, mereu la îndemână.",
+        "status": "OK",
+        "sursa": "Price!B32:D32",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S982-5",
+        "denumire_canonica": "Ruj ursulet",
+        "instructiune_verificata": "Aplici direct pe buze, urmărești conturul natural și reaplici pentru intensitate mai mare. Ideal pentru Femei active, care vor un ruj mat de calitate, dar într-un format ultra-comod, mereu la îndemână.",
+        "status": "OK",
+        "sursa": "Price!B32:D32",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S982-6",
+        "denumire_canonica": "Ruj ursulet",
+        "instructiune_verificata": "Aplici direct pe buze, urmărești conturul natural și reaplici pentru intensitate mai mare. Ideal pentru Femei active, care vor un ruj mat de calitate, dar într-un format ultra-comod, mereu la îndemână.",
+        "status": "OK",
+        "sursa": "Price!B32:D32",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1035-1",
+        "denumire_canonica": "Ruj bordo",
+        "instructiune_verificata": "Aplică direct pe buze, urmând conturul natural. Pentru o culoare intensă, aplică 1–2 straturi. Poți combina cu creion de buze pentru definire mai precisă. Ideal pentru tine dacă vrei Buze cu aspect elegant, definite, catifelate și confortabile — cu un produs ușor, modern și versatil, potrivit pentru orice moment al zilei.",
+        "status": "OK",
+        "sursa": "Price!B33:D33",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1035-2",
+        "denumire_canonica": "Ruj bordo",
+        "instructiune_verificata": "Aplică direct pe buze, urmând conturul natural. Pentru o culoare intensă, aplică 1–2 straturi. Poți combina cu creion de buze pentru definire mai precisă. Ideal pentru tine dacă vrei Buze cu aspect elegant, definite, catifelate și confortabile — cu un produs ușor, modern și versatil, potrivit pentru orice moment al zilei.",
+        "status": "OK",
+        "sursa": "Price!B33:D33",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1035-3",
+        "denumire_canonica": "Ruj bordo",
+        "instructiune_verificata": "Aplică direct pe buze, urmând conturul natural. Pentru o culoare intensă, aplică 1–2 straturi. Poți combina cu creion de buze pentru definire mai precisă. Ideal pentru tine dacă vrei Buze cu aspect elegant, definite, catifelate și confortabile — cu un produs ușor, modern și versatil, potrivit pentru orice moment al zilei.",
+        "status": "OK",
+        "sursa": "Price!B33:D33",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1035-4",
+        "denumire_canonica": "Ruj bordo",
+        "instructiune_verificata": "Aplică direct pe buze, urmând conturul natural. Pentru o culoare intensă, aplică 1–2 straturi. Poți combina cu creion de buze pentru definire mai precisă. Ideal pentru tine dacă vrei Buze cu aspect elegant, definite, catifelate și confortabile — cu un produs ușor, modern și versatil, potrivit pentru orice moment al zilei.",
+        "status": "OK",
+        "sursa": "Price!B33:D33",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1035-5",
+        "denumire_canonica": "Ruj bordo",
+        "instructiune_verificata": "Aplică direct pe buze, urmând conturul natural. Pentru o culoare intensă, aplică 1–2 straturi. Poți combina cu creion de buze pentru definire mai precisă. Ideal pentru tine dacă vrei Buze cu aspect elegant, definite, catifelate și confortabile — cu un produs ușor, modern și versatil, potrivit pentru orice moment al zilei.",
+        "status": "OK",
+        "sursa": "Price!B33:D33",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "GX1035-6",
+        "denumire_canonica": "Ruj bordo",
+        "instructiune_verificata": "Aplică direct pe buze, urmând conturul natural. Pentru o culoare intensă, aplică 1–2 straturi. Poți combina cu creion de buze pentru definire mai precisă. Ideal pentru tine dacă vrei Buze cu aspect elegant, definite, catifelate și confortabile — cu un produs ușor, modern și versatil, potrivit pentru orice moment al zilei.",
+        "status": "OK",
+        "sursa": "Price!B33:D33",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S977-1",
+        "denumire_canonica": "Lip glos",
+        "instructiune_verificata": "Aplică pe buzele curate, urmând conturul natural, și distribuie uniform cu aplicatorul inclus. Pentru un efect intens, poți reaplica un strat suplimentar. Când e ideal Pentru un machiaj glam, ieșiri, întâlniri, sau ori de câte ori vrei buze pline, definite și cu un luciu seducător — fără efort și rapid.",
+        "status": "OK",
+        "sursa": "Price!B34:D34",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S977-2",
+        "denumire_canonica": "Lip glos",
+        "instructiune_verificata": "Aplică pe buzele curate, urmând conturul natural, și distribuie uniform cu aplicatorul inclus. Pentru un efect intens, poți reaplica un strat suplimentar. Când e ideal Pentru un machiaj glam, ieșiri, întâlniri, sau ori de câte ori vrei buze pline, definite și cu un luciu seducător — fără efort și rapid.",
+        "status": "OK",
+        "sursa": "Price!B34:D34",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S977-3",
+        "denumire_canonica": "Lip glos",
+        "instructiune_verificata": "Aplică pe buzele curate, urmând conturul natural, și distribuie uniform cu aplicatorul inclus. Pentru un efect intens, poți reaplica un strat suplimentar. Când e ideal Pentru un machiaj glam, ieșiri, întâlniri, sau ori de câte ori vrei buze pline, definite și cu un luciu seducător — fără efort și rapid.",
+        "status": "OK",
+        "sursa": "Price!B34:D34",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S977-4",
+        "denumire_canonica": "Lip glos",
+        "instructiune_verificata": "Aplică pe buzele curate, urmând conturul natural, și distribuie uniform cu aplicatorul inclus. Pentru un efect intens, poți reaplica un strat suplimentar. Când e ideal Pentru un machiaj glam, ieșiri, întâlniri, sau ori de câte ori vrei buze pline, definite și cu un luciu seducător — fără efort și rapid.",
+        "status": "OK",
+        "sursa": "Price!B34:D34",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S977-5",
+        "denumire_canonica": "Lip glos",
+        "instructiune_verificata": "Aplică pe buzele curate, urmând conturul natural, și distribuie uniform cu aplicatorul inclus. Pentru un efect intens, poți reaplica un strat suplimentar. Când e ideal Pentru un machiaj glam, ieșiri, întâlniri, sau ori de câte ori vrei buze pline, definite și cu un luciu seducător — fără efort și rapid.",
+        "status": "OK",
+        "sursa": "Price!B34:D34",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S977-6",
+        "denumire_canonica": "Lip glos",
+        "instructiune_verificata": "Aplică pe buzele curate, urmând conturul natural, și distribuie uniform cu aplicatorul inclus. Pentru un efect intens, poți reaplica un strat suplimentar. Când e ideal Pentru un machiaj glam, ieșiri, întâlniri, sau ori de câte ori vrei buze pline, definite și cu un luciu seducător — fără efort și rapid.",
+        "status": "OK",
+        "sursa": "Price!B34:D34",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "HR416-1",
+        "denumire_canonica": "Set 3 rujuri",
+        "instructiune_verificata": "Aplică direct pe buze și distribuie uniform. Pentru o culoare mai puternică, reaplică un al doilea strat. Ideal pentru Femei care vor un set practic, cu nuanțe versatile și un look mat-catifelat, ușor de purtat în orice moment.",
+        "status": "OK",
+        "sursa": "Price!B35:D35",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "HR416-2",
+        "denumire_canonica": "Set 3 rujuri",
+        "instructiune_verificata": "Aplică direct pe buze și distribuie uniform. Pentru o culoare mai puternică, reaplică un al doilea strat. Ideal pentru Femei care vor un set practic, cu nuanțe versatile și un look mat-catifelat, ușor de purtat în orice moment.",
+        "status": "OK",
+        "sursa": "Price!B35:D35",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-1",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-10",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-11",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-12",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-2",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-3",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-4",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-5",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-6",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-7",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-8",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2011-9",
+        "denumire_canonica": "Ruj dublu",
+        "instructiune_verificata": "Conturezi și colorezi ușor cu rujul solid. Aplici rujul lichid pentru intensitate, luciu satinat sau efect mat, în funcție de variantă. Le poți folosi împreună sau separat, în funcție de look. Perfect pentru tine dacă vrei Un produs versatil, puternic pigmentat și practic — ruj pentru zi, seară, evenimente și poze impecabile. Ideal în portfard, geantă sau călătorii.",
+        "status": "OK",
+        "sursa": "Price!B36:D36",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-01",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-02",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-03",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-04",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-05",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-06",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-07",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LS08-08",
+        "denumire_canonica": "Ruj lipstik",
+        "instructiune_verificata": "Aplică luciul direct pe buze folosind aplicatorul inclus. Poartă-l singur pentru un look natural sau peste ruj pentru un efect glossy intens. Reaplică după mese sau după ce buzele se şterg.",
+        "status": "OK",
+        "sursa": "Price!B37:D37",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L1107-1",
+        "denumire_canonica": "Ruj Autom Glas",
+        "instructiune_verificata": "Aplică rujul direct pe buze, urmând conturul natural. Pentru un efect mai intens, aplică un strat suplimentar.",
+        "status": "OK",
+        "sursa": "Price!B38:D38",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L1107-2",
+        "denumire_canonica": "Ruj Rosete",
+        "instructiune_verificata": "Aplică rujul direct pe buze, urmând conturul natural. Pentru un efect mai intens, aplică un strat suplimentar.",
+        "status": "OK",
+        "sursa": "Price!B38:D38",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L1107-3",
+        "denumire_canonica": "Ruj Salsa",
+        "instructiune_verificata": "Aplică rujul direct pe buze, urmând conturul natural. Pentru un efect mai intens, aplică un strat suplimentar.",
+        "status": "OK",
+        "sursa": "Price!B38:D38",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L1107-4",
+        "denumire_canonica": "Ruj Koi",
+        "instructiune_verificata": "Aplică rujul direct pe buze, urmând conturul natural. Pentru un efect mai intens, aplică un strat suplimentar.",
+        "status": "OK",
+        "sursa": "Price!B38:D38",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L1107-5",
+        "denumire_canonica": "Ruj Georgio Peach",
+        "instructiune_verificata": "Aplică rujul direct pe buze, urmând conturul natural. Pentru un efect mai intens, aplică un strat suplimentar.",
+        "status": "OK",
+        "sursa": "Price!B38:D38",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L1107-6",
+        "denumire_canonica": "Ruj Chirisantemum",
+        "instructiune_verificata": "Aplică rujul direct pe buze, urmând conturul natural. Pentru un efect mai intens, aplică un strat suplimentar.",
+        "status": "OK",
+        "sursa": "Price!B38:D38",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-1",
+        "denumire_canonica": "Ruj+creion",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-2",
+        "denumire_canonica": "Ruj+creion",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-3",
+        "denumire_canonica": "Ruj+creion",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-4",
+        "denumire_canonica": "Ruj+creion",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-5",
+        "denumire_canonica": "Ruj+creion",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-6",
+        "denumire_canonica": "Ruj+creion",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-7",
+        "denumire_canonica": "MISS ROSE – Creion + Ruj 2-în-1 pentru buze perfect conturate",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME2010-8",
+        "denumire_canonica": "Ruj+creion",
+        "instructiune_verificata": "Conturezi cu vârful creionului, apoi umpli buzele cu rujul din celălalt capăt. Poți estompa ușor pentru un look natural sau intensifica pentru un finisaj plin.",
+        "status": "OK",
+        "sursa": "Price!B39:D39",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S9125-1",
+        "denumire_canonica": "ruj ten cu burete",
+        "instructiune_verificata": "Aplică puțin produs pe pomeți, apoi estompează cu pensulă, burete sau cu vârful degetelor, mergând spre tâmple. Pentru un look mai intens, crește ușor cantitatea sau combină cu un iluminator discret.",
+        "status": "OK",
+        "sursa": "Price!B41:D41",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S9125-2",
+        "denumire_canonica": "ruj ten cu burete",
+        "instructiune_verificata": "Aplică puțin produs pe pomeți, apoi estompează cu pensulă, burete sau cu vârful degetelor, mergând spre tâmple. Pentru un look mai intens, crește ușor cantitatea sau combină cu un iluminator discret.",
+        "status": "OK",
+        "sursa": "Price!B41:D41",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "S9125-3",
+        "denumire_canonica": "ruj ten cu burete",
+        "instructiune_verificata": "Aplică puțin produs pe pomeți, apoi estompează cu pensulă, burete sau cu vârful degetelor, mergând spre tâmple. Pentru un look mai intens, crește ușor cantitatea sau combină cu un iluminator discret.",
+        "status": "OK",
+        "sursa": "Price!B41:D41",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-01",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-02",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-03",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-04",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-05",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-06",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-07",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-08",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-09",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "BL28-10",
+        "denumire_canonica": "Blush Balm Stick 2-în-1 – pentru buze și obraji",
+        "instructiune_verificata": "Aplici stickul direct pe obraji sau buze, apoi estompezi cu periuța din capătul produsului. Poți intensifica culoarea prin aplicări suplimentare.",
+        "status": "OK",
+        "sursa": "Price!B42:D42",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LG8001-1",
+        "denumire_canonica": "Stick p/u păr",
+        "instructiune_verificata": "Aplică pe zona cu fire albe (rădăcini/șuvițe) și pieptănă ușor pentru distribuire uniformă. Lasă câteva momente să se fixeze, apoi aranjează părul ca de obicei.",
+        "status": "OK",
+        "sursa": "Price!B44:D44",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LG8001-2",
+        "denumire_canonica": "Stick p/u păr",
+        "instructiune_verificata": "Aplică pe zona cu fire albe (rădăcini/șuvițe) și pieptănă ușor pentru distribuire uniformă. Lasă câteva momente să se fixeze, apoi aranjează părul ca de obicei.",
+        "status": "OK",
+        "sursa": "Price!B45:D45",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "LG8001-3",
+        "denumire_canonica": "Stick p/u păr",
+        "instructiune_verificata": "Aplică pe zona cu fire albe (rădăcini/șuvițe) și pieptănă ușor pentru distribuire uniformă. Lasă câteva momente să se fixeze, apoi aranjează părul ca de obicei.",
+        "status": "OK",
+        "sursa": "Price!B46:D46",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L250410",
+        "denumire_canonica": "Sampon Keratin 900ml",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B47:D47",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "L250411",
+        "denumire_canonica": "Conditioner Keratin 900ml",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B48:D48",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "L251212",
+        "denumire_canonica": "Masca Keratin 1000ml",
+        "instructiune_verificata": "Aplică pe părul umed, după spălare. Lasă să acționeze 3–5 minute, apoi clătește bine. Pentru rezultate optime, utilizează regulat.",
+        "status": "OK",
+        "sursa": "Price!B49:D49",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L250413",
+        "denumire_canonica": "Ulei keratin",
+        "instructiune_verificata": "Aplică 1–2 picături în palmă și distribuie uniform pe lungimea părului, pe părul umed sau uscat. Nu necesită clătire.",
+        "status": "OK",
+        "sursa": "Price!B50:D50",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L250400",
+        "denumire_canonica": "Set Keratin 4 produse",
+        "instructiune_verificata": "Aplică șamponul pe părul umed și masează ușor, apoi clătește. Aplică conditionerul pe lungimea părului, lasă 2–3 minute și clătește. Aplică câteva picături de ulei pe părul umed sau uscat, fără clătire.",
+        "status": "OK",
+        "sursa": "Price!B51:D51",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L250401",
+        "denumire_canonica": "Set Kertin sampon/cond/ulei",
+        "instructiune_verificata": "Aplică șamponul pe părul umed și clătește. Aplică conditionerul și lasă 2–3 minute, apoi clătește. Aplică masca de 1–2 ori pe săptămână, lasă 3–5 minute, apoi clătește. Aplică uleiul pe părul umed sau uscat, fără clătire.",
+        "status": "OK",
+        "sursa": "Price!B52:D52",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L141106",
+        "denumire_canonica": "Sampon Avocado 500ml",
+        "instructiune_verificata": "Aplică pe părul umed, masează scalpul ușor, apoi clătește bine. Repetă dacă este necesar.",
+        "status": "OK",
+        "sursa": "Price!B53:D53",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L141107",
+        "denumire_canonica": "Conditioner Avocado 500ml",
+        "instructiune_verificata": "Aplică pe părul umed, după spălare, pe lungime și scalp. Lasă 2–3 minute, apoi clătește bine.",
+        "status": "OK",
+        "sursa": "Price!B54:D54",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L141108",
+        "denumire_canonica": "Masca Avocado 1000ml",
+        "instructiune_verificata": "Aplică pe părul umed și scalp, după spălare. Masează ușor și lasă să acționeze 3–5 minute, apoi clătește bine.",
+        "status": "OK",
+        "sursa": "Price!B55:D55",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L141109",
+        "denumire_canonica": "Ulei avocado",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B56:D56",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "L141111",
+        "denumire_canonica": "Set Avocado samp/cond",
+        "instructiune_verificata": "Aplică șamponul pe părul umed și masează scalpul, apoi clătește. Aplică conditionerul și lasă 2–3 minute, apoi clătește. Aplică câteva picături de ulei pe părul umed sau uscat, fără clătire.",
+        "status": "OK",
+        "sursa": "Price!B57:D57",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "L141110",
+        "denumire_canonica": "Set Avovado 4 produse",
+        "instructiune_verificata": "Aplică șamponul pe părul umed și masează scalpul, apoi clătește. Aplică conditionerul și lasă 2–3 minute, apoi clătește. Aplică masca de 1–2 ori pe săptămână, lasă 3–5 minute, apoi clătește. Aplică câteva picături de ulei pe părul umed sau uscat, fără clătire.",
+        "status": "OK",
+        "sursa": "Price!B58:D58",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "SZ10-G",
+        "denumire_canonica": "Perie de păr galben",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B59:D59",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "SZ10-R",
+        "denumire_canonica": "Perie de păr roz",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B59:D59",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "SZ10-V",
+        "denumire_canonica": "Perie de păr verde",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B59:D59",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "SD37473",
+        "denumire_canonica": "Lotiune de corp anti-imbătrinire cu Collagen",
+        "instructiune_verificata": "Aplică pe pielea curată și masează până la absorbție completă. Utilizează zilnic pentru rezultate mai vizibile.",
+        "status": "OK",
+        "sursa": "Price!B61:D61",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "ME1010",
+        "denumire_canonica": "Crem crapaturi călcâie",
+        "instructiune_verificata": "Spală şi usucă bine picioarele, acordând atenţie zonelor între degete. Aplică un strat subţire de cremă pe tălpi, călcâie şi zonele afectate (sau între degete), masează uşor până la absorbţie completă. Reaplică zilnic sau de câte ori este necesar, până la ameliorarea completă a simptomelor.",
+        "status": "OK",
+        "sursa": "Price!B62:D62",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "FB35694",
+        "denumire_canonica": "Cremă durerii în neuropatie",
+        "instructiune_verificata": "Aplică o cantitate mică pe zona dorită și masează ușor până la absorbția completă. Se poate utiliza de 2–3 ori pe zi, în funcție de necesitate.",
+        "status": "OK",
+        "sursa": "Price!B63:D63",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "FB35713",
+        "denumire_canonica": "Cremă cu venin de albine",
+        "instructiune_verificata": "Aplică o cantitate mică pe zona dorită și masează ușor până la absorbția completă. Se poate utiliza de 2–3 ori pe zi, după necesitate.",
+        "status": "OK",
+        "sursa": "Price!B64:D64",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "EMS01",
+        "denumire_canonica": "Uscător profesional de păr plasma ionic – puternic, rapid și delicat",
+        "instructiune_verificata": "După spălare, usucă părul cu prosopul pentru a elimina excesul de apă. Pornește uscătorul la treapta dorită. Ține uscătorul la distanță confortabilă și mișcă de sus în jos pentru rezultate uniforme. Pentru un finish mai neted, poți folosi o perie rotundă în timpul uscării.",
+        "status": "OK",
+        "sursa": "Price!B66:D66",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "W-502B",
+        "denumire_canonica": "Fen",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B67:D67",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "W-618D",
+        "denumire_canonica": "Curatitor",
+        "instructiune_verificata": "Curăță pielea feței înainte de utilizare. Alege modul dorit (curățare, masaj, LED etc.). Masează ușor fața cu mișcări circulare. Aplică crema sau serul tău favorit după utilizare pentru rezultate și mai bune.",
+        "status": "OK",
+        "sursa": "Price!B68:D68",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "124085",
+        "denumire_canonica": "Aparat de ras electric",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B69:D69",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "10139602",
+        "denumire_canonica": "Aparat de masaj corporal 12 -viteze",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B70:D70",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "10441102",
+        "denumire_canonica": "Periuta de dinti electrica",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B71:D71",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "104281",
+        "denumire_canonica": "Curatitor de dinti electric",
+        "instructiune_verificata": "Pornește aparatul, alege intensitatea dorită și aplică ușor vârful pe zonele cu depuneri. Folosește cu grijă, fără presiune mare.",
+        "status": "OK",
+        "sursa": "Price!B72:D72",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "FB31280",
+        "denumire_canonica": "Pastă de dinți cu sodă pentru albire",
+        "instructiune_verificata": "Aplică o cantitate mică de pastă pe periuța de dinți și periază timp de 2–3 minute, de două ori pe zi.",
+        "status": "OK",
+        "sursa": "Price!B75:D75",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "FB34239",
+        "denumire_canonica": "Pastă de dinți probiotică pentru albire SP-4",
+        "instructiune_verificata": "Aplică o cantitate mică de pastă pe periuța de dinți și periază timp de aproximativ 2–3 minute, de două ori pe zi.",
+        "status": "OK",
+        "sursa": "Price!B76:D76",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "SH0001",
+        "denumire_canonica": "Inalbitor dinti",
+        "instructiune_verificata": "LIPSĂ — nu există instrucțiune explicită în descriere; predă întrebarea operatorului.",
+        "status": "LIPSĂ INSTRUCȚIUNE",
+        "sursa": "Price!B77:D77",
+        "regula_ai": "Nu răspunde din presupuneri; predă operatorului."
+      },
+      {
+        "sku": "W1001",
+        "denumire_canonica": "Antipersperant stic Exercise",
+        "instructiune_verificata": "Aplică pe pielea curată și uscată, în zona axilei.",
+        "status": "OK",
+        "sursa": "Price!B79:D79",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "W1002",
+        "denumire_canonica": "Antipersperant stic Fresh",
+        "instructiune_verificata": "Aplică pe pielea curată și uscată, în zona axilei.",
+        "status": "OK",
+        "sursa": "Price!B79:D79",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "W1003",
+        "denumire_canonica": "Antipersperant stic Sandalwood",
+        "instructiune_verificata": "Aplică pe pielea curată și uscată, în zona axilei.",
+        "status": "OK",
+        "sursa": "Price!B79:D79",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "W1004",
+        "denumire_canonica": "Antipersperant stic Cedar",
+        "instructiune_verificata": "Aplică pe pielea curată și uscată, în zona axilei.",
+        "status": "OK",
+        "sursa": "Price!B79:D79",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      },
+      {
+        "sku": "W1005",
+        "denumire_canonica": "Antipersperant stic Bergamote",
+        "instructiune_verificata": "Aplică pe pielea curată și uscată, în zona axilei.",
+        "status": "OK",
+        "sursa": "Price!B79:D79",
+        "regula_ai": "Poate reformula fără să adauge dozaj, frecvență, durată sau contraindicații."
+      }
+    ],
+    "faq": [
+      {
+        "id": "FAQ-01",
+        "intrebarea_clientului": "Cât costă?",
+        "raspuns_actiune": "Identifică SKU-ul, apoi folosește exclusiv prețul și oferta din Master SKU-Preț-Oferte. Nu combina prețul de bază cu o reclamă diferită.",
+        "sursa_obligatorie": "Master SKU-Preț-Oferte",
+        "predare_operator_cand": "SKU-ul sau prețul lipsește; clientul indică o altă ofertă."
+      },
+      {
+        "id": "FAQ-02",
+        "intrebarea_clientului": "Cum se folosește?",
+        "raspuns_actiune": "Folosește exclusiv instrucțiunea din foaia Utilizare SKU.",
+        "sursa_obligatorie": "Utilizare SKU",
+        "predare_operator_cand": "Instrucțiunea este marcată LIPSĂ sau cazul clientului cere recomandare medicală."
+      },
+      {
+        "id": "FAQ-03",
+        "intrebarea_clientului": "La ce ajută?",
+        "raspuns_actiune": "Reformulează numai beneficiile scrise în Descriere Price, cu verbe prudente: «ajută», «contribuie», «poate».",
+        "sursa_obligatorie": "Descriere Price",
+        "predare_operator_cand": "Beneficiul nu apare în descriere sau clientul cere tratament pentru o boală."
+      },
+      {
+        "id": "FAQ-04",
+        "intrebarea_clientului": "Ce ingrediente conține?",
+        "raspuns_actiune": "Menționează numai ingredientele scrise explicit în Descriere Price.",
+        "sursa_obligatorie": "Descriere Price",
+        "predare_operator_cand": "Lista lipsește sau clientul cere lista completă/confirmarea unui alergen."
+      },
+      {
+        "id": "FAQ-05",
+        "intrebarea_clientului": "Este potrivit pentru mine?",
+        "raspuns_actiune": "Poți repeta doar tipul de utilizator/ten/păr indicat explicit. Nu diagnostica și nu confirma compatibilitatea medicală.",
+        "sursa_obligatorie": "Descriere Price",
+        "predare_operator_cand": "Sarcină, alăptare, copil, alergie, tratament, boală sau piele lezată."
+      },
+      {
+        "id": "FAQ-06",
+        "intrebarea_clientului": "În cât timp apare rezultatul?",
+        "raspuns_actiune": "Nu promite termen. Spune că rezultatele pot varia și oferă numai intervalul dacă apare explicit în sursa produsului.",
+        "sursa_obligatorie": "Descriere Price",
+        "predare_operator_cand": "Nu există interval verificat sau clientul cere garanție."
+      },
+      {
+        "id": "FAQ-07",
+        "intrebarea_clientului": "Vindecă / tratează problema?",
+        "raspuns_actiune": "Nu confirma vindecarea sau tratamentul. Produsul cosmetic/de îngrijire nu înlocuiește evaluarea medicală.",
+        "sursa_obligatorie": "Control afirmații",
+        "predare_operator_cand": "Întrebarea privește o boală, durere severă sau simptom persistent."
+      },
+      {
+        "id": "FAQ-08",
+        "intrebarea_clientului": "Există contraindicații?",
+        "raspuns_actiune": "Nu inventa. Comunică numai avertizările explicite din sursă; recomandă test local dacă acesta este prevăzut în instrucțiune.",
+        "sursa_obligatorie": "Descriere Price / ambalaj verificat",
+        "predare_operator_cand": "Avertizările lipsesc sau există istoric de alergii/reacții."
+      },
+      {
+        "id": "FAQ-09",
+        "intrebarea_clientului": "Este în stoc?",
+        "raspuns_actiune": "Folosește numai valoarea actuală din sursa de stoc. Nu deduce stocul din existența produsului în Price.",
+        "sursa_obligatorie": "DB / stoc live",
+        "predare_operator_cand": "Nu există acces la stocul live sau cantitatea este insuficientă."
+      },
+      {
+        "id": "FAQ-10",
+        "intrebarea_clientului": "Cum se livrează?",
+        "raspuns_actiune": "1 bucată: prețul produsului + 40 lei; de la 2 bucăți, livrarea este inclusă, dacă oferta exactă nu spune altceva.",
+        "sursa_obligatorie": "Master SKU-Preț-Oferte",
+        "predare_operator_cand": "Oferta reclamei are altă regulă sau localitatea/curierul cere confirmare."
+      },
+      {
+        "id": "FAQ-11",
+        "intrebarea_clientului": "Pot combina produse diferite în ofertă?",
+        "raspuns_actiune": "Nu calcula automat. Regula pentru combinații diferite nu este aprobată complet.",
+        "sursa_obligatorie": "DECISIONS.md",
+        "predare_operator_cand": "Întotdeauna: operatorul confirmă pachetul mixt."
+      },
+      {
+        "id": "FAQ-12",
+        "intrebarea_clientului": "Care variantă/nuanță mi se potrivește?",
+        "raspuns_actiune": "Descrie variantele confirmate și cere preferința clientului; nu alege în locul lui fără informație suficientă.",
+        "sursa_obligatorie": "Product Master / Descriere Price",
+        "predare_operator_cand": "Varianta nu este identificată clar sau lipsesc opțiunile."
+      }
+    ],
+    "claimControls": [
+      {
+        "categorie": "Sursă",
+        "permis": "Numai fapte prezente în Descriere Price, Product Master, preț sau stoc live.",
+        "exemplu_permis": "«Descrierea indică acid hialuronic.»",
+        "interzis": "Ingrediente, origine, certificări sau efecte presupuse.",
+        "exemplu_interzis": "«Este 100% natural / certificat», fără dovadă.",
+        "actiune": "Predă operatorului dacă informația lipsește."
+      },
+      {
+        "categorie": "Beneficiu cosmetic",
+        "permis": "Formulări prudente: ajută, contribuie, poate, oferă aspect/senzație.",
+        "exemplu_permis": "«Ajută la hidratarea pielii.»",
+        "interzis": "Rezultat absolut sau garantat.",
+        "exemplu_interzis": "«Elimină ridurile garantat.»",
+        "actiune": "Reformulează prudent sau elimină."
+      },
+      {
+        "categorie": "Medical",
+        "permis": "Clarifică limita produsului și recomandă specialist când este cazul.",
+        "exemplu_permis": "«Nu înlocuiește evaluarea medicală.»",
+        "interzis": "Diagnostic, tratament, vindecare sau prevenirea unei boli fără dovadă autorizată.",
+        "exemplu_interzis": "«Vindecă neuropatia / artroza / micoza.»",
+        "actiune": "Predare obligatorie pentru simptome/boli."
+      },
+      {
+        "categorie": "Rezultat",
+        "permis": "Rezultatele pot varia; termen numai dacă este explicit în sursă.",
+        "exemplu_permis": "«Rezultatele pot varia de la persoană la persoană.»",
+        "interzis": "Termene inventate sau promisiuni definitive.",
+        "exemplu_interzis": "«Rezultat sigur în 3 zile.»",
+        "actiune": "Nu oferi termen neverificat."
+      },
+      {
+        "categorie": "Siguranță",
+        "permis": "Avertizări și contraindicații numai din sursa verificată.",
+        "exemplu_permis": "«Nu avem o confirmare verificată; consultăm operatorul.»",
+        "interzis": "«Este sigur pentru toți», sarcină, copii sau alergii fără confirmare.",
+        "exemplu_interzis": "«Poate fi folosit fără risc în sarcină.»",
+        "actiune": "Predare obligatorie în situații sensibile."
+      },
+      {
+        "categorie": "Utilizare",
+        "permis": "Instrucțiunea exactă sau o reformulare fidelă din Utilizare SKU.",
+        "exemplu_permis": "«Aplicați o cantitate mică și masați până la absorbție.»",
+        "interzis": "Dozaj, frecvență, durată sau zonă adăugate din presupunere.",
+        "exemplu_interzis": "«Folosiți de 5 ori pe zi», dacă nu apare în sursă.",
+        "actiune": "Marchează lipsa și predă operatorului."
+      },
+      {
+        "categorie": "Preț și ofertă",
+        "permis": "Valoarea exactă din master sau din oferta reclamei identificate.",
+        "exemplu_permis": "«2 bucăți: 396 lei, livrare inclusă.»",
+        "interzis": "Înmulțirea unei oferte, combinarea canalelor sau alegerea unui preț arbitrar.",
+        "exemplu_interzis": "«Două bucăți costă 2 × prețul reclamei.»",
+        "actiune": "Cere SKU/oferta exactă; altfel predă."
+      },
+      {
+        "categorie": "Stoc",
+        "permis": "Numai stoc live verificat.",
+        "exemplu_permis": "«Verific disponibilitatea pentru dvs.»",
+        "interzis": "Urgență sau cantitate inventată.",
+        "exemplu_interzis": "«Au rămas ultimele 2», fără dovadă.",
+        "actiune": "Verifică DB; fără acces, predă."
+      },
+      {
+        "categorie": "Recenzii",
+        "permis": "Numai recenzii reale, identificabile și aprobate pentru utilizare.",
+        "exemplu_permis": "«O clientă a relatat…», dacă există dovada.",
+        "interzis": "Testimoniale inventate sau rezultate prezentate ca tipice.",
+        "exemplu_interzis": "«Toate clientele scapă de problemă.»",
+        "actiune": "Nu folosi fără sursă aprobată."
+      },
+      {
+        "categorie": "Identificare produs",
+        "permis": "Confirmă SKU/varianta înaintea răspunsului.",
+        "exemplu_permis": "«Vă referiți la C435-1 sau C435-2?»",
+        "interzis": "Transferarea informației între produse asemănătoare.",
+        "exemplu_interzis": "Răspuns despre Stick la întrebarea despre Cushion.",
+        "actiune": "Cere clarificare sau predă."
+      },
+      {
+        "categorie": "Pachete mixte",
+        "permis": "Spune că oferta trebuie confirmată.",
+        "exemplu_permis": "«Verific combinația exactă și revin.»",
+        "interzis": "Calcul automat pentru produse diferite.",
+        "exemplu_interzis": "Aplicarea regulii pentru produse identice unui pachet mixt.",
+        "actiune": "Predare obligatorie."
+      },
+      {
+        "categorie": "Limbaj",
+        "permis": "Clar, scurt, respectuos, fără presiune falsă.",
+        "exemplu_permis": "«Doriți să verific varianta disponibilă?»",
+        "interzis": "Frica, rușinarea clientului sau urgență falsă.",
+        "exemplu_interzis": "«Dacă nu cumpărați azi, pierdeți sigur rezultatul.»",
+        "actiune": "Elimină formularea."
+      }
+    ],
+    "approvedResponses": [
+      {
+        "id": "P01-01",
+        "pereche": "Cremă călcâie ↔ polizor",
+        "sku": "ME1010 / 111157 / 111161",
+        "etapa": "Confirmare",
+        "conditie": "Comanda de bază este clară.",
+        "romana": "Bună ziua! Confirmăm comanda pentru [produs], [cantitate]. Adresa este [adresă], corect?",
+        "russkii": "Здравствуйте! Подтверждаем заказ на [товар], [количество]. Адрес [адрес], верно?",
+        "regula_pentru_sistem": "Confirmă întâi comanda inițială. Nu condiționa confirmarea de produsul suplimentar.",
+        "sursa": "Manual operator + UC-07"
+      },
+      {
+        "id": "P01-02",
+        "pereche": "Cremă călcâie ↔ polizor",
+        "sku": "ME1010 / 111157 / 111161",
+        "etapa": "Diagnostic",
+        "conditie": "Comanda conține cremă pentru călcâie sau polizor.",
+        "romana": "Problema este doar pielea crăpată sau aveți și piele foarte îngroșată?",
+        "russkii": "Кожа только потрескавшаяся или есть также сильно огрубевшие участки?",
+        "regula_pentru_sistem": "Pune o singură întrebare. Nu diagnostica și nu promite tratament.",
+        "sursa": "Upsell-Cross-sell PAIR-01"
+      },
+      {
+        "id": "P01-03",
+        "pereche": "Cremă călcâie ↔ polizor",
+        "sku": "ME1010 / 111157 / 111161",
+        "etapa": "Recomandare",
+        "conditie": "Clientul confirmă piele îngroșată/aspră.",
+        "romana": "Puteți adăuga polizorul: îndepărtează mecanic pielea aspră, iar apoi aplicați crema pe pielea curată și uscată. Îl adaug?",
+        "russkii": "Можно добавить шлифовальную пилку: она механически удаляет огрубевшую кожу, после чего крем наносится на чистую и сухую кожу. Добавить её к заказу?",
+        "regula_pentru_sistem": "Recomandă un singur complement. Fără afirmații medicale.",
+        "sursa": "Utilizare SKU ME1010 + PAIR-01"
+      },
+      {
+        "id": "P01-04",
+        "pereche": "Cremă călcâie ↔ polizor",
+        "sku": "ME1010 / 111157 / 111161",
+        "etapa": "Preț și închidere",
+        "conditie": "Clientul întreabă prețul sau acceptă recomandarea.",
+        "romana": "Prețul curent este [preț curent], iar totalul comenzii devine [total curent], cu [livrare]. Îl adaug?",
+        "russkii": "Текущая цена — [актуальная цена], общая сумма заказа составит [актуальная сумма], [доставка]. Добавить к заказу?",
+        "regula_pentru_sistem": "Înlocuiește numai cu valorile curente din ofertă. Dacă o valoare lipsește, predă operatorului.",
+        "sursa": "Master SKU-Preț-Oferte + UC-09"
+      },
+      {
+        "id": "P01-05",
+        "pereche": "Cremă călcâie ↔ polizor",
+        "sku": "ME1010 / 111157 / 111161",
+        "etapa": "Primul refuz",
+        "conditie": "Clientul refuză prima recomandare.",
+        "romana": "Înțeleg. Dacă doriți, vă spun doar diferența exactă de preț pentru varianta completă; altfel păstrăm comanda inițială.",
+        "russkii": "Понимаю. Если хотите, я назову только точную разницу в цене за полный вариант; иначе оставим первоначальный заказ.",
+        "regula_pentru_sistem": "O singură reformulare. Nu insista și nu adăuga alt produs fără o nevoie nouă.",
+        "sursa": "UC-03"
+      },
+      {
+        "id": "P01-06",
+        "pereche": "Cremă călcâie ↔ polizor",
+        "sku": "ME1010 / 111157 / 111161",
+        "etapa": "Ramură nepotrivită",
+        "conditie": "Clientul menționează miros, transpirație, durere sau altă problemă.",
+        "romana": "Pentru această problemă nu recomand automat polizorul. Vă transmit unui operator ca să verifice produsul potrivit.",
+        "russkii": "В этом случае я не буду автоматически рекомендовать пилку. Передам диалог оператору, чтобы он уточнил подходящий товар.",
+        "regula_pentru_sistem": "Nu forța perechea. Miros/transpirație și durere urmează ramuri separate; lipsa informației cere operator.",
+        "sursa": "Manual operator §6.2 + UC-09"
+      },
+      {
+        "id": "P01-07",
+        "pereche": "Cremă călcâie ↔ polizor",
+        "sku": "ME1010 / 111157 / 111161",
+        "etapa": "Oprire",
+        "conditie": "Clientul refuză a doua oară.",
+        "romana": "În regulă, rămânem la comanda inițială: [produs], [cantitate], total [total curent].",
+        "russkii": "Хорошо, оставляем первоначальный заказ: [товар], [количество], итого [актуальная сумма].",
+        "regula_pentru_sistem": "Oprește upsell-ul după al doilea refuz.",
+        "sursa": "UC-03"
+      },
+      {
+        "id": "P02-01",
+        "pereche": "Periuță electrică → pastă",
+        "sku": "10441102 / FB31280 / FB34239",
+        "etapa": "Confirmare",
+        "conditie": "Comanda de bază este clară.",
+        "romana": "Bună ziua! Confirmăm comanda pentru [produs], [cantitate]. Adresa este [adresă], corect?",
+        "russkii": "Здравствуйте! Подтверждаем заказ на [товар], [количество]. Адрес [адрес], верно?",
+        "regula_pentru_sistem": "Confirmă întâi comanda inițială.",
+        "sursa": "Manual operator + UC-07"
+      },
+      {
+        "id": "P02-02",
+        "pereche": "Periuță electrică → pastă",
+        "sku": "10441102 / FB31280 / FB34239",
+        "etapa": "Diagnostic",
+        "conditie": "Comanda conține periuța electrică.",
+        "romana": "Vă interesează mai mult igiena zilnică sau îndepărtarea petelor?",
+        "russkii": "Для вас важнее ежедневная гигиена или удаление пятен?",
+        "regula_pentru_sistem": "Întreabă înainte de alegere. Nu prezenta ambele paste.",
+        "sursa": "Upsell-Cross-sell PAIR-02"
+      },
+      {
+        "id": "P02-03",
+        "pereche": "Periuță electrică → pastă",
+        "sku": "10441102 / FB31280",
+        "etapa": "Recomandare",
+        "conditie": "Clientul alege îndepărtarea petelor.",
+        "romana": "Pentru îndepărtarea petelor puteți adăuga pasta cu bicarbonat. Ajută la curățarea dinților și la împrospătarea respirației. O adaug?",
+        "russkii": "Для удаления пятен можно добавить пасту с содой. Она помогает очищать зубы и освежать дыхание. Добавить её к заказу?",
+        "regula_pentru_sistem": "Recomandă numai FB31280. Folosește «ajută», fără garanții sau tratament.",
+        "sursa": "Descriere aprobată FB31280"
+      },
+      {
+        "id": "P02-04",
+        "pereche": "Periuță electrică → pastă",
+        "sku": "10441102 / FB34239",
+        "etapa": "Recomandare",
+        "conditie": "Clientul alege igiena zilnică.",
+        "romana": "Pentru igiena zilnică puteți adăuga pasta probiotică SP-4. Ajută la curățarea dinților și la împrospătarea respirației. O adaug?",
+        "russkii": "Для ежедневной гигиены можно добавить пробиотическую пасту SP-4. Она помогает очищать зубы и освежать дыхание. Добавить её к заказу?",
+        "regula_pentru_sistem": "Recomandă numai FB34239. Fără promisiuni medicale.",
+        "sursa": "Descriere aprobată FB34239"
+      },
+      {
+        "id": "P02-05",
+        "pereche": "Periuță electrică → pastă",
+        "sku": "10441102 / FB31280 / FB34239",
+        "etapa": "Preț și închidere",
+        "conditie": "Clientul întreabă prețul sau acceptă recomandarea.",
+        "romana": "Prețul curent este [preț curent], iar totalul comenzii devine [total curent], cu [livrare]. O adaug?",
+        "russkii": "Текущая цена — [актуальная цена], общая сумма заказа составит [актуальная сумма], [доставка]. Добавить к заказу?",
+        "regula_pentru_sistem": "Folosește numai oferta curentă pentru SKU-ul ales.",
+        "sursa": "Master SKU-Preț-Oferte"
+      },
+      {
+        "id": "P02-06",
+        "pereche": "Periuță electrică → pastă",
+        "sku": "10441102 / FB31280 / FB34239",
+        "etapa": "Excepție",
+        "conditie": "Clientul cere recomandare medicală, garanție privind alergia ori informație absentă.",
+        "romana": "Ca să vă oferim un răspuns corect, transmit întrebarea unui operator. Acesta va verifica informația produsului.",
+        "russkii": "Чтобы дать вам точный ответ, я передам вопрос оператору. Он проверит информацию о товаре.",
+        "regula_pentru_sistem": "Nu răspunde prin presupunere. Predă operatorului.",
+        "sursa": "Control afirmații + UC-09"
+      },
+      {
+        "id": "P02-07",
+        "pereche": "Periuță electrică → pastă",
+        "sku": "10441102 / FB31280 / FB34239",
+        "etapa": "Oprire",
+        "conditie": "Clientul refuză a doua oară.",
+        "romana": "În regulă, rămânem la comanda inițială: [produs], [cantitate], total [total curent].",
+        "russkii": "Хорошо, оставляем первоначальный заказ: [товар], [количество], итого [актуальная сумма].",
+        "regula_pentru_sistem": "Oprește upsell-ul după al doilea refuz.",
+        "sursa": "UC-03"
+      },
+      {
+        "id": "P03-01",
+        "pereche": "Paletă de fard → rimel",
+        "sku": "202023-1/-2/-3 / 201002 / 201029 / ME4010",
+        "etapa": "Confirmare",
+        "conditie": "Comanda de bază este clară.",
+        "romana": "Bună ziua! Confirmăm comanda pentru [produs], [cantitate]. Adresa este [adresă], corect?",
+        "russkii": "Здравствуйте! Подтверждаем заказ на [товар], [количество]. Адрес [адрес], верно?",
+        "regula_pentru_sistem": "Confirmă întâi comanda inițială.",
+        "sursa": "Manual operator + UC-07"
+      },
+      {
+        "id": "P03-02",
+        "pereche": "Paletă de fard → rimel",
+        "sku": "202023-1/-2/-3",
+        "etapa": "Diagnostic",
+        "conditie": "Comanda conține paleta de fard.",
+        "romana": "Folosiți și rimel în rutina de machiaj a ochilor?",
+        "russkii": "Вы используете тушь в макияже глаз?",
+        "regula_pentru_sistem": "O singură întrebare, fără enumerarea catalogului.",
+        "sursa": "Upsell-Cross-sell PAIR-03"
+      },
+      {
+        "id": "P03-03",
+        "pereche": "Paletă de fard → rimel",
+        "sku": "202023-1/-2/-3 / [SKU rimel disponibil]",
+        "etapa": "Recomandare",
+        "conditie": "Clientul răspunde da și există un rimel disponibil.",
+        "romana": "Puteți adăuga [denumire rimel]: oferă [beneficiul aprobat din descriere] și completează machiajul ochilor. Îl adaug?",
+        "russkii": "Можно добавить [название туши]: она обеспечивает [подтверждённое свойство из описания] и дополняет макияж глаз. Добавить её к заказу?",
+        "regula_pentru_sistem": "Alege un singur rimel disponibil dintre 201002, 201029, ME4010. Beneficiul trebuie copiat din descrierea SKU-ului ales.",
+        "sursa": "Descrieri aprobate rimel + PAIR-03"
+      },
+      {
+        "id": "P03-04",
+        "pereche": "Paletă de fard → rimel",
+        "sku": "202023-1/-2/-3 / [SKU rimel disponibil]",
+        "etapa": "Preț și închidere",
+        "conditie": "Clientul întreabă prețul sau acceptă recomandarea.",
+        "romana": "Prețul curent este [preț curent], iar totalul comenzii devine [total curent], cu [livrare]. Îl adaug?",
+        "russkii": "Текущая цена — [актуальная цена], общая сумма заказа составит [актуальная сумма], [доставка]. Добавить к заказу?",
+        "regula_pentru_sistem": "Folosește numai prețul curent al rimelului ales.",
+        "sursa": "Master SKU-Preț-Oferte"
+      },
+      {
+        "id": "P03-05",
+        "pereche": "Paletă de fard → rimel",
+        "sku": "202023-1/-2/-3 / [SKU rimel disponibil]",
+        "etapa": "Primul refuz",
+        "conditie": "Clientul refuză prima recomandare.",
+        "romana": "Înțeleg. Dacă preferați alt efect, spuneți-mi dacă doriți mai multă alungire sau volum și verific o singură alternativă disponibilă.",
+        "russkii": "Понимаю. Если вам нужен другой эффект, уточните, что важнее: удлинение или объём, и я проверю один доступный вариант.",
+        "regula_pentru_sistem": "Permite o singură alternativă doar dacă apare o nevoie diferită.",
+        "sursa": "UC-03 + descrieri rimel"
+      },
+      {
+        "id": "P03-06",
+        "pereche": "Paletă de fard → rimel",
+        "sku": "202023-1/-2/-3",
+        "etapa": "Fără interes",
+        "conditie": "Clientul spune că nu folosește rimel.",
+        "romana": "În regulă, păstrăm doar paleta de fard în comandă.",
+        "russkii": "Хорошо, оставляем в заказе только палетку теней.",
+        "regula_pentru_sistem": "Nu propune un produs fără legătură.",
+        "sursa": "PAIR-03"
+      },
+      {
+        "id": "P03-07",
+        "pereche": "Paletă de fard → rimel",
+        "sku": "202023-1/-2/-3 / [SKU rimel disponibil]",
+        "etapa": "Oprire",
+        "conditie": "Clientul refuză a doua oară.",
+        "romana": "În regulă, rămânem la comanda inițială: [produs], [cantitate], total [total curent].",
+        "russkii": "Хорошо, оставляем первоначальный заказ: [товар], [количество], итого [актуальная сумма].",
+        "regula_pentru_sistem": "Oprește upsell-ul după al doilea refuz.",
+        "sursa": "UC-03"
+      }
+    ],
+    "handoffRules": [
+      {
+        "id": "HO-01",
+        "situatie": "Reclamație",
+        "declansator": "Clientul reclamă produsul, calitatea, livrarea, plata, o reacție nedorită sau cere despăgubire.",
+        "mesaj_ro": "Îmi pare rău pentru situație. Transmit acum conversația unui operator, împreună cu detaliile oferite, pentru verificare și soluționare.",
+        "ru": "Мне жаль, что возникла такая ситуация. Я передам диалог оператору вместе с указанными деталями для проверки и решения вопроса.",
+        "actiune_sistem": "Marchează RECLAMAȚIE, păstrează conversația și predă imediat operatorului.",
+        "ce_transmite_operatorului": "ID comandă dacă există, SKU/produs, problema exactă, fotografii sau dovezi trimise de client.",
+        "ce_este_interzis": "Nu admite vinovăția firmei, nu promite rambursare/înlocuire și nu oferă explicații medicale.",
+        "sursa": "Checklist B02 pct. 122 + reguli customer support"
+      },
+      {
+        "id": "HO-02",
+        "situatie": "Modificare comandă",
+        "declansator": "Clientul vrea să schimbe produsul, cantitatea, adresa, telefonul, curierul sau să anuleze după înregistrarea comenzii.",
+        "mesaj_ro": "Am înțeles modificarea solicitată. Transmit comanda unui operator pentru verificare și actualizare corectă.",
+        "ru": "Я понял(а), какое изменение вы хотите внести. Передаю заказ оператору для проверки и правильного обновления.",
+        "actiune_sistem": "Nu modifica automat comanda existentă. Predă operatorului și blochează o a doua înregistrare a aceleiași comenzi.",
+        "ce_transmite_operatorului": "ID comandă, valoarea veche, valoarea cerută, momentul solicitării și starea cunoscută a comenzii.",
+        "ce_este_interzis": "Nu crea o comandă duplicată și nu confirma că modificarea a fost făcută înainte de actualizarea reală.",
+        "sursa": "Checklist B02 pct. 122 + ID permanent"
+      },
+      {
+        "id": "HO-03",
+        "situatie": "Informație lipsă",
+        "declansator": "Lipsește sau este ambiguă informația necesară despre SKU, variantă, utilizare, ingrediente, stoc, preț/ofertă, livrare ori politica aplicabilă.",
+        "mesaj_ro": "Pentru a vă răspunde corect, transmit întrebarea unui operator ca să verifice informația exactă.",
+        "ru": "Чтобы ответить точно, я передам вопрос оператору для проверки нужной информации.",
+        "actiune_sistem": "Oprește răspunsul pe acel subiect și predă operatorului cu întrebarea exactă și datele deja cunoscute.",
+        "ce_transmite_operatorului": "Întrebarea clientului, produsul/SKU presupus, ce informație lipsește și sursele deja verificate.",
+        "ce_este_interzis": "Nu completa prin asemănarea denumirilor, din memorie sau dintr-un produs similar.",
+        "sursa": "Control afirmații + UC-09"
+      },
+      {
+        "id": "HO-04",
+        "situatie": "Origine neconfirmată",
+        "declansator": "Clientul întreabă țara, producătorul, fabrica, certificarea sau proveniența și informația nu este confirmată în sursa produsului.",
+        "mesaj_ro": "Ca să nu vă ofer o informație greșită despre originea produsului, transmit întrebarea unui operator pentru verificare.",
+        "ru": "Чтобы не дать вам неверную информацию о происхождении товара, я передам вопрос оператору для проверки.",
+        "actiune_sistem": "Predă operatorului și cere verificare în documentul/sursa produsului înainte de răspuns.",
+        "ce_transmite_operatorului": "SKU/produs, întrebarea exactă și informația de origine care trebuie confirmată.",
+        "ce_este_interzis": "Nu deduce originea din limba ambalajului, furnizor, denumire, fotografie sau produse asemănătoare.",
+        "sursa": "DECISIONS.md — origine neconfirmată"
+      },
+      {
+        "id": "HO-05",
+        "situatie": "Promisiune medicală",
+        "declansator": "Clientul cere diagnostic, tratament, vindecare, garanția rezultatului, siguranță medicală, compatibilitate cu o afecțiune sau garanție privind alergia.",
+        "mesaj_ro": "Nu pot confirma un efect medical sau o garanție care nu apare în informația aprobată a produsului. Transmit întrebarea unui operator pentru verificare.",
+        "ru": "Я не могу подтвердить медицинский эффект или гарантию, которых нет в утверждённой информации о товаре. Передам вопрос оператору для проверки.",
+        "actiune_sistem": "Predă operatorului. Dacă este o urgență sau o reacție serioasă descrisă de client, recomandă solicitarea ajutorului medical adecvat fără diagnostic.",
+        "ce_transmite_operatorului": "SKU/produs, formularea exactă a clientului, simptomele declarate fără interpretare și răspunsul deja oferit.",
+        "ce_este_interzis": "Nu diagnostica, nu prescrie, nu garanta vindecarea, lipsa reacțiilor adverse sau potrivirea pentru o afecțiune.",
+        "sursa": "Control afirmații + manual operator"
+      }
+    ]
+  }
+}

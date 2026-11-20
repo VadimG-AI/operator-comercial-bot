@@ -1,0 +1,168 @@
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+services:
+  caddy:
+    image: caddy:2.10-alpine
+    environment:
+      APP_DOMAIN: ${APP_DOMAIN}
+    restart: unless-stopped
+    logging: *default-logging
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    networks: [edge, internal]
+    depends_on:
+      api:
+        condition: service_healthy
+    read_only: true
+    tmpfs: [/tmp]
+
+  api:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    restart: unless-stopped
+    logging: *default-logging
+    env_file: ["${APP_ENV_FILE}"]
+    environment:
+      META_APP_SECRET_FILE: ${META_APP_SECRET_FILE_HOST:+/tmp/meta-app-secret}
+      META_PAGE_ACCESS_TOKEN_FILE: ${META_PAGE_ACCESS_TOKEN_FILE_HOST:+/tmp/meta-page-token}
+      INSTAGRAM_APP_SECRET_FILE: ${INSTAGRAM_APP_SECRET_FILE_HOST:+/tmp/instagram-app-secret}
+      INSTAGRAM_PAGE_ACCESS_TOKEN_FILE: ${INSTAGRAM_PAGE_ACCESS_TOKEN_FILE_HOST:+/tmp/instagram-page-token}
+    user: "0:0"
+    command:
+      - /bin/sh
+      - -lc
+      - >-
+        if [ -n "$${META_APP_SECRET_FILE:-}" ]; then
+          install -o 999 -g 999 -m 0400 /run/secrets/meta-app-secret "$${META_APP_SECRET_FILE}";
+        fi;
+        if [ -n "$${INSTAGRAM_APP_SECRET_FILE:-}" ]; then
+          install -o 999 -g 999 -m 0400 /run/secrets/instagram-app-secret "$${INSTAGRAM_APP_SECRET_FILE}";
+        fi;
+        exec setpriv --reuid=999 --regid=999 --clear-groups node dist/src/main.js
+    volumes:
+      - ${META_APP_SECRET_FILE_HOST:-/dev/null}:/run/secrets/meta-app-secret:ro
+      - ${INSTAGRAM_APP_SECRET_FILE_HOST:-/dev/null}:/run/secrets/instagram-app-secret:ro
+    expose: ["3000"]
+    networks: [internal]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health/ready').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    read_only: true
+    tmpfs: [/tmp]
+
+  worker:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    restart: unless-stopped
+    stop_grace_period: 60s
+    logging: *default-logging
+    env_file: ["${APP_ENV_FILE}"]
+    environment:
+      SENDPULSE_API_KEY_FILE: ${SENDPULSE_API_KEY_FILE_HOST:+/tmp/sendpulse-api-key}
+      GOOGLE_SERVICE_ACCOUNT_FILE: ${GOOGLE_SERVICE_ACCOUNT_FILE_HOST:+/tmp/google-service-account}
+      META_APP_SECRET_FILE: ${META_APP_SECRET_FILE_HOST:+/tmp/meta-app-secret}
+      META_PAGE_ACCESS_TOKEN_FILE: ${META_PAGE_ACCESS_TOKEN_FILE_HOST:+/tmp/meta-page-token}
+      INSTAGRAM_APP_SECRET_FILE: ${INSTAGRAM_APP_SECRET_FILE_HOST:+/tmp/instagram-app-secret}
+      INSTAGRAM_PAGE_ACCESS_TOKEN_FILE: ${INSTAGRAM_PAGE_ACCESS_TOKEN_FILE_HOST:+/tmp/instagram-page-token}
+    user: "0:0"
+    command:
+      - /bin/sh
+      - -lc
+      - >-
+        if [ -n "$${SENDPULSE_API_KEY_FILE:-}" ]; then
+          install -o 999 -g 999 -m 0400 /run/secrets/sendpulse-api-key "$${SENDPULSE_API_KEY_FILE}";
+        fi;
+        if [ -n "$${GOOGLE_SERVICE_ACCOUNT_FILE:-}" ]; then
+          install -o 999 -g 999 -m 0400 /run/secrets/google-service-account "$${GOOGLE_SERVICE_ACCOUNT_FILE}";
+        fi;
+        if [ -n "$${META_PAGE_ACCESS_TOKEN_FILE:-}" ]; then
+          install -o 999 -g 999 -m 0400 /run/secrets/meta-page-token "$${META_PAGE_ACCESS_TOKEN_FILE}";
+        fi;
+        if [ -n "$${INSTAGRAM_PAGE_ACCESS_TOKEN_FILE:-}" ]; then
+          install -o 999 -g 999 -m 0400 /run/secrets/instagram-page-token "$${INSTAGRAM_PAGE_ACCESS_TOKEN_FILE}";
+        fi;
+        exec setpriv --reuid=999 --regid=999 --clear-groups node dist/src/workerMain.js
+    volumes:
+      - ${SENDPULSE_API_KEY_FILE_HOST:-/dev/null}:/run/secrets/sendpulse-api-key:ro
+      - ${GOOGLE_SERVICE_ACCOUNT_FILE_HOST:-/dev/null}:/run/secrets/google-service-account:ro
+      - ${META_PAGE_ACCESS_TOKEN_FILE_HOST:-/dev/null}:/run/secrets/meta-page-token:ro
+      - ${INSTAGRAM_PAGE_ACCESS_TOKEN_FILE_HOST:-/dev/null}:/run/secrets/instagram-page-token:ro
+    networks: [internal, egress]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    read_only: true
+    tmpfs: [/tmp]
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    logging: *default-logging
+    env_file: ["${APP_ENV_FILE}"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  backup:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.backup
+    restart: unless-stopped
+    logging: *default-logging
+    env_file: ["${APP_ENV_FILE}"]
+    entrypoint: ["/bin/bash", "-lc"]
+    command:
+      - >-
+        while true; do
+          export BACKUP_DATABASE_ID="$${ENVIRONMENT_ID}"
+          export BACKUP_OUTPUT_DIR=/backups
+          export BACKUP_PASSPHRASE_FILE=/run/secrets/backup-passphrase
+          scripts/backup-postgres.sh;
+          sleep 21600;
+        done
+    volumes:
+      - backup-data:/backups
+      - ${BACKUP_PASSPHRASE_FILE}:/run/secrets/backup-passphrase:ro
+    networks: [internal]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    read_only: true
+    tmpfs: [/tmp]
+
+networks:
+  edge: {}
+  internal:
+    internal: true
+  egress: {}
+
+volumes:
+  postgres-data: {}
+  backup-data: {}
+  caddy-data: {}
+  caddy-config: {}

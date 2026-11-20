@@ -1,0 +1,20 @@
+[
+  {
+    "info": null,
+    "service": "messenger",
+    "title": "comment_entry",
+    "bot": {
+      "url": "https://m.me/demo_page",
+      "external_id": "fb-page-demo",
+      "id": "bot-messenger-demo",
+      "name": "Demo Messenger Bot"
+    },
+    "contact": {
+      "id": "contact-messenger-demo",
+      "name": "Client demonstrativ",
+      "last_message": "TEST G3 — verificare automată",
+      "tags": []
+    },
+    "date": 1792745400
+  }
+]

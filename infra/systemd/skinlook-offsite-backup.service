@@ -1,0 +1,13 @@
+[Unit]
+Description=Copy recent encrypted Skin Look backups to Google Drive
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+UMask=0077
+ExecStart=/usr/bin/rclone copy /var/lib/docker/volumes/skin-look-ai-staging-backups/_data skinlook-backup:SkinLook-AI-Backups/staging --config=/root/.config/rclone/rclone.conf --include=*.dump.enc --include=*.manifest.json --max-age=7h --immutable --checkers=4 --transfers=2 --log-file=/var/log/skinlook-offsite-backup.log --log-level=INFO
+
+[Install]
+WantedBy=multi-user.target

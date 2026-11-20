@@ -1,0 +1,228 @@
+{
+  "version": 2,
+  "cases": [
+    {
+      "id": "case-01-reaction",
+      "kind": "reaction",
+      "conversationId": "replay-01",
+      "steps": [
+        {
+          "inboundMessageId": "replay-01-in-1",
+          "text": "👍",
+          "rawPayload": {
+            "attachments": [
+              {
+                "type": "like"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-02-adverse",
+      "kind": "adverse",
+      "conversationId": "replay-02",
+      "steps": [
+        {
+          "inboundMessageId": "replay-02-in-1",
+          "text": "Am vânătăi și o reacție neplăcută.",
+          "decision": {
+            "action": "handoff",
+            "intent": "adverse_reaction",
+            "stage": "unclear",
+            "replyText": "",
+            "handoffReason": "adverse_reaction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-03-product",
+      "kind": "product",
+      "conversationId": "replay-03",
+      "initialState": {
+        "productSku": "DEMO-VIOLET-01",
+        "productName": "Pastă violetă",
+        "productSourceId": "fixture-product-violet",
+        "productConfidence": 0.99
+      },
+      "steps": [
+        {
+          "inboundMessageId": "replay-03-in-1",
+          "text": "Cum folosesc pasta violetă?",
+          "decision": {
+            "action": "reply",
+            "intent": "product_usage",
+            "stage": "unclear",
+            "replyText": "Pentru pasta violetă, urmați instrucțiunile de pe ambalaj.",
+            "handoffReason": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-04-clarification",
+      "kind": "clarification",
+      "branches": [
+        {
+          "id": "without-referral",
+          "conversationId": "replay-04a",
+          "steps": [
+            {
+              "inboundMessageId": "replay-04a-in-1",
+              "text": "Preț?",
+              "decision": {
+                "action": "reply",
+                "intent": "product_clarification",
+                "stage": "unclear",
+                "replyText": "Despre ce produs doriți să aflați prețul?",
+                "handoffReason": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "persistent-context",
+          "conversationId": "replay-04b",
+          "initialState": {
+            "productSku": "DEMO-CREAM-01",
+            "productName": "Cremă demo",
+            "productSourceId": "fixture-product-cream",
+            "productConfidence": 0.99
+          },
+          "steps": [
+            {
+              "inboundMessageId": "replay-04b-in-1",
+              "text": "Preț?",
+              "decision": {
+                "action": "reply",
+                "intent": "offer",
+                "stage": "unclear",
+                "replyText": "Oferta pentru crema demo este disponibilă; doriți să vă ajut cu o comandă?",
+                "handoffReason": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-05-order",
+      "kind": "order",
+      "conversationId": "replay-05",
+      "profileName": "Client fictiv 5",
+      "initialState": {
+        "productSku": "DEMO-CREAM-01",
+        "productName": "Cremă demo",
+        "productSourceId": "fixture-product-cream",
+        "productConfidence": 0.99,
+        "deliveryMethod": "courier",
+        "isTransnistria": false
+      },
+      "steps": [
+        {
+          "inboundMessageId": "replay-05-in-1",
+          "text": "Doresc o bucată.",
+          "decision": {
+            "action": "reply",
+            "intent": "order_details",
+            "stage": "unclear",
+            "replyText": "Spuneți localitatea, adresa și telefonul.",
+            "handoffReason": null,
+            "orderPatch": {
+              "quantity": 1,
+              "acceptedOfferTotal": 270,
+              "deliveryMethod": "courier",
+              "isTransnistria": false
+            }
+          }
+        },
+        {
+          "inboundMessageId": "replay-05-in-2",
+          "text": "Localitate fictivă, Strada Test 5; telefon +37300000005.",
+          "decision": {
+            "action": "reply",
+            "intent": "order_confirmation",
+            "stage": "unclear",
+            "replyText": "Confirmați comanda pentru Cremă demo, 1 buc., în total 270 lei?",
+            "handoffReason": null,
+            "orderPatch": {
+              "deliveryAddress": "Localitate fictivă, Strada Test 5",
+              "phone": "+37300000005",
+              "deliveryMethod": "courier",
+              "isTransnistria": false
+            }
+          }
+        },
+        {
+          "inboundMessageId": "replay-05-in-3",
+          "text": "Da.",
+          "decision": {
+            "action": "confirm_order",
+            "intent": "order_confirmation",
+            "stage": "order_complete",
+            "replyText": "",
+            "handoffReason": null,
+            "orderPatch": {
+              "confirmedByCustomer": true
+            }
+          }
+        }
+      ],
+      "catalog": [
+        {
+          "sku": "DEMO-CREAM-01",
+          "title": "Cremă demo",
+          "offers": [
+            {
+              "quantity": 1,
+              "price": 230,
+              "deliveryIncluded": false
+            }
+          ],
+          "sourceId": "fixture-product-cream"
+        }
+      ]
+    },
+    {
+      "id": "case-06-ownership",
+      "kind": "ownership",
+      "ownership": {
+        "now": "2026-11-08T12:00:00.000Z",
+        "metaLeaseUntil": "2026-11-08T11:59:59.000Z",
+        "knownOrder": {
+          "quantity": 1,
+          "phone": "+37300000006",
+          "deliveryAddress": "Localitate fictivă, Strada Test 6"
+        },
+        "dashboard": {
+          "owner": "human",
+          "ownerSource": "dashboard",
+          "ownerUntil": null
+        }
+      }
+    },
+    {
+      "id": "case-07-comment",
+      "kind": "comment",
+      "comment": {
+        "text": "Preț?",
+        "payloadPresent": true,
+        "privateDraft": "Ciornă privată de test."
+      }
+    },
+    {
+      "id": "case-08-historical-offer-snapshot",
+      "kind": "offer_snapshot",
+      "conversationId": "replay-08",
+      "snapshotMode": "historical"
+    },
+    {
+      "id": "case-09-new-offer-snapshot",
+      "kind": "offer_snapshot",
+      "conversationId": "replay-09",
+      "snapshotMode": "new"
+    }
+  ]
+}
